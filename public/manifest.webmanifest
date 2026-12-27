@@ -1,0 +1,18 @@
+{
+  "name": "Bin — Cinema do Sul Global",
+  "short_name": "Bin",
+  "description": "Plataforma social, crítica e revista de cinema do Sul Global — binxd.com",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1B1410",
+  "theme_color": "#1B1410",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

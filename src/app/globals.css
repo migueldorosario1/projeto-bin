@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme="cinema"] {
+  --bin-bg: #1B1410;
+  --bin-surface: #2A1F19;
+  --bin-surface-2: #352720;
+  --bin-border: rgba(244, 235, 221, 0.12);
+  --bin-text: #F4EBDD;
+  --bin-muted: rgba(244, 235, 221, 0.72);
+}
+
+[data-theme="sepia"] {
+  --bin-bg: #F5ECD7;
+  --bin-surface: #EFE2C4;
+  --bin-surface-2: #E5D4AE;
+  --bin-border: rgba(43, 29, 20, 0.16);
+  --bin-text: #2B1D14;
+  --bin-muted: rgba(43, 29, 20, 0.72);
+}
+
+[data-theme="contrast"] {
+  --bin-bg: #000000;
+  --bin-surface: #121212;
+  --bin-surface-2: #1E1E1E;
+  --bin-border: rgba(255, 255, 255, 0.3);
+  --bin-text: #FFFFFF;
+  --bin-muted: rgba(255, 255, 255, 0.82);
+}
+
+html,
+body {
+  background-color: var(--bin-bg);
+  color: var(--bin-text);
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Tactile card glow */
+.bin-card {
+  background-color: var(--bin-surface);
+  border: 1px solid var(--bin-border);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bin-card:hover {
+  border-color: rgba(242, 169, 59, 0.45);
+}
+
+/* Editorial prose rhythm inspired by Moka Reader */
+.moka-prose p {
+  line-height: 1.82;
+  margin-bottom: 1.35rem;
+}
