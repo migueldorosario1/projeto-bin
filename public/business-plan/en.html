@@ -3,57 +3,56 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Business Plan — Project Bin (binxd.com) · Dec 27, 2026</title>
+<title>Business Plan — Project Bin (binxd.com) · Audited Revision Dec 28, 2026</title>
 <style>
-:root{--bg:#1B1410;--surface:#2A1F19;--surface2:#352720;--border:rgba(244,235,221,.13);--text:#F4EBDD;--muted:rgba(244,235,221,.75);--saffron:#F2A93B;--terra:#D4553A;--green:#1F6F5C;}
+:root{--bg:#1B1410;--surface:#2A1F19;--surface2:#352720;--border:rgba(244,235,221,.13);--text:#F4EBDD;--muted:rgba(244,235,221,.76);--saffron:#F2A93B;--terra:#D4553A;--green:#1F6F5C;}
 *{box-sizing:border-box;}
 body{margin:0;background:var(--bg);color:var(--text);font-family:'Noto Sans',system-ui,-apple-system,sans-serif;line-height:1.65;}
 a{color:var(--saffron);text-decoration:none;} a:hover{text-decoration:underline;}
 header{position:sticky;top:0;z-index:30;background:rgba(27,20,16,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);padding:12px 20px;}
-.nav-wrap{max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+.nav-wrap{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;}
 .brand{display:flex;align-items:center;gap:10px;font-family:Georgia,serif;font-weight:700;font-size:20px;}
 .pill{font-family:system-ui,sans-serif;font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;background:rgba(242,169,59,.18);color:var(--saffron);border:1px solid rgba(242,169,59,.4);}
 .pill-red{background:rgba(212,85,58,.22);color:#ff9b85;border-color:rgba(212,85,58,.5);}
 .pill-green{background:rgba(31,111,92,.28);color:#8be4ce;border-color:rgba(31,111,92,.6);}
-.nav-links{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;}
+.nav-links{display:flex;gap:8px;flex-wrap:wrap;font-size:12px;}
 .nav-links a{padding:5px 10px;border-radius:8px;background:var(--surface);color:var(--text);border:1px solid var(--border);}
 .nav-links a:hover{border-color:var(--saffron);text-decoration:none;}
-main{max-width:1180px;margin:0 auto;padding:28px 20px 80px;}
+main{max-width:1200px;margin:0 auto;padding:28px 20px 80px;}
 .hero{background:linear-gradient(135deg,#2A1F19 0%,#1B1410 55%,#1F3A32 100%);border:1px solid rgba(242,169,59,.35);border-radius:24px;padding:32px;margin-bottom:28px;}
 h1,h2,h3{font-family:Georgia,'Noto Serif',serif;margin-top:0;line-height:1.25;}
 h1{font-size:clamp(28px,4vw,42px);margin-bottom:12px;}
-h2{font-size:24px;color:var(--saffron);margin-bottom:10px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
-.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:20px;}
+h2{font-size:23px;color:var(--saffron);margin-bottom:10px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:20px;}
 .kpi{background:rgba(0,0,0,.28);border:1px solid var(--border);border-radius:16px;padding:16px;}
-.kpi .val{font-family:Georgia,serif;font-size:26px;font-weight:700;color:var(--saffron);}
+.kpi .val{font-family:Georgia,serif;font-size:24px;font-weight:700;color:var(--saffron);}
 .kpi .lbl{font-size:12px;color:var(--muted);margin-top:4px;}
 section.card{background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:24px;margin-bottom:22px;}
 .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;}
 .alert-box{background:rgba(212,85,58,.12);border:1px solid rgba(212,85,58,.45);border-radius:14px;padding:14px 16px;font-size:13px;margin-bottom:14px;}
 .ok-box{background:rgba(31,111,92,.16);border:1px solid rgba(31,111,92,.5);border-radius:14px;padding:14px 16px;font-size:13px;margin-bottom:14px;}
 .chart-box{background:var(--bg);border:1px solid var(--border);border-radius:16px;padding:18px;margin:14px 0;}
-.bar-row{display:grid;grid-template-columns:150px 1fr 90px;align-items:center;gap:10px;margin:8px 0;font-size:13px;}
+.bar-row{display:grid;grid-template-columns:160px 1fr 95px;align-items:center;gap:10px;margin:8px 0;font-size:13px;}
 .bar-track{height:16px;background:var(--surface2);border-radius:999px;overflow:hidden;position:relative;}
 .bar-fill{height:100%;border-radius:999px;transition:width .4s ease;}
 .bar-fill.saffron{background:linear-gradient(90deg,#D4553A,#F2A93B);}
 .bar-fill.green{background:linear-gradient(90deg,#1F6F5C,#4BB89B);}
-.bar-fill.muted{background:#6C5B51;}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;}
 .tab-btn{cursor:pointer;padding:7px 14px;border-radius:10px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-size:12px;font-weight:700;}
 .tab-btn.active{background:var(--saffron);color:#1B1410;border-color:var(--saffron);}
-table{width:100%;border-collapse:collapse;font-size:13px;margin-top:10px;}
-th,td{padding:9px 10px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top;}
-th{color:var(--saffron);font-size:11px;text-transform:uppercase;letter-spacing:.05em;background:rgba(0,0,0,.2);}
+table{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:10px;}
+th,td{padding:8px 9px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top;}
+th{color:var(--saffron);font-size:11px;text-transform:uppercase;letter-spacing:.05em;background:rgba(0,0,0,.25);position:sticky;top:0;}
 tr:hover td{background:rgba(242,169,59,.05);}
 .table-wrap{overflow-x:auto;max-height:540px;overflow-y:auto;border:1px solid var(--border);border-radius:14px;}
-.search-input{width:100%;max-width:420px;padding:9px 14px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-size:13px;margin-bottom:10px;}
+.search-input{width:100%;max-width:440px;padding:9px 14px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-size:13px;margin-bottom:10px;}
 .timeline{border-left:3px solid var(--saffron);padding-left:18px;margin-left:8px;}
 .tl-item{margin-bottom:14px;position:relative;}
 .tl-item::before{content:'';position:absolute;left:-25px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--terra);border:2px solid var(--saffron);}
 .tl-year{font-weight:700;color:var(--saffron);font-size:13px;}
 .muted{color:var(--muted);font-size:13px;}
 footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--border);font-size:12px;color:var(--muted);}
-@media(max-width:640px){.bar-row{grid-template-columns:110px 1fr 70px;font-size:12px;}}
+@media(max-width:640px){.bar-row{grid-template-columns:115px 1fr 74px;font-size:12px;}}
 </style>
 </head>
 <body>
@@ -61,17 +60,17 @@ footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--border);font-
   <div class="nav-wrap">
     <div class="brand">
       <span>Bin</span>
-      <span class="pill">binxd.com · Business Plan EN</span>
-      <span class="pill pill-green">100% Audited · Dec 27, 2026</span>
+      <span class="pill">binxd.com · Business Plan EN (v1.1 Audited)</span>
+      <span class="pill pill-green">Dec 28, 2026</span>
     </div>
     <nav class="nav-links">
-      <a href="#thesis">Thesis & 14 Pillars</a>
-      <a href="#charts">Interactive Charts</a>
-      <a href="#audit">100% Data Audit</a>
-      <a href="#lists">Full Film Lists (80 IN + 27 BR + Top 5k)</a>
-      <a href="#timeline">Letterboxd Timeline</a>
-      <a href="#gsff">GSFF 685 & Bin Magazine</a>
-      <a href="pt.html" style="border-color:#F2A93B;color:#F2A93B">Versão em Português →</a>
+      <a href="#thesis">Thesis & Pillars</a>
+      <a href="#charts">Charts</a>
+      <a href="#elephants">Elephants (FR × NP)</a>
+      <a href="#lists">Top 250 (80 IN + 27 BR)</a>
+      <a href="#top20-5k">Top 20 & Top 5,000</a>
+      <a href="#sources">Sources & Dates</a>
+      <a href="pt" style="border-color:#F2A93B;color:#F2A93B">Versão em Português →</a>
     </nav>
   </div>
 </header>
@@ -79,46 +78,44 @@ footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--border);font-
 <main>
   <section class="hero">
     <span class="pill pill-red">PRIORITY #1 ALGORITHM: "CANNON SHOT" (2+ SIMULTANEOUS COUNTRIES)</span>
-    <span class="pill" style="margin-left:6px">Live Experimental App: projeto-bin.vercel.app</span>
-    <h1 style="margin-top:12px">Project Bin (`binxd.com`) — Global South Cinema Business Plan & Audited Dossier</h1>
-    <p class="muted" style="font-size:15px;max-width:860px">
-      Social film platform, integrated cultural publication (<strong>Bin Magazine</strong>), and B2B2C distribution-as-information & marketing engine built for Global South cinema.
-      Leadership: <strong>Miguel do Rosário</strong> & <strong>Priscila Miranda do Rosário</strong> (`priscila@fenixfilmes.com`, Lead Chair of GSFF).
-      Technical Architecture & Audit: <strong>Samira Alencar (AG-2096 [CLOUD])</strong>.
+    <span class="pill" style="margin-left:6px">Forensic Revision · Dec 28, 2026</span>
+    <h1 style="margin-top:12px">Project Bin (`binxd.com`) — Consolidated Business Plan & Audited Source Ledger</h1>
+    <p class="muted" style="font-size:15px;max-width:880px">
+      Social film platform, integrated cultural magazine (<strong>Bin Magazine</strong>), and B2B2C distribution-as-information & marketing engine for Global South cinema.
+      Leadership: <strong>Miguel do Rosário</strong> & <strong>Priscila Miranda do Rosário</strong> (<code>priscila@fenixfilmes.com</code>, Lead Chair of GSFF).
+      Technical Audit & Architecture: <strong>Samira Alencar (AG-2096 [CLOUD])</strong>.
     </p>
     <div class="kpi-grid">
-      <div class="kpi"><div class="val">35M / US$ 330M</div><div class="lbl">Letterboxd acquired by The New York Times (Dec 7, 2026) — English-only & US-centric</div></div>
-      <div class="kpi"><div class="val">685 submissions</div><div class="lbl">GSFF founding base via FilmFreeway · 100% weekly filmmaker updates + explicit opt-in</div></div>
-      <div class="kpi"><div class="val">80 IN · 27 BR · 19 IR</div><div class="lbl">Live 250/250 audit of Global South Top 250 (Dec 2 header stated 77 / 30 / 21)</div></div>
-      <div class="kpi"><div class="val">8 Languages + RTL</div><div class="lbl">PT, EN, ES, ZH, HI, TR, AR (RTL), FA (RTL) · Moka Reader tactile UI · Zero TMDB in AI</div></div>
+      <div class="kpi"><div class="val">35M · US$ 330M</div><div class="lbl">Letterboxd: acquisition agreement by NYT <strong>announced Dec 7, 2026</strong> (not yet closed; closing expected Q1 2027)</div></div>
+      <div class="kpi"><div class="val">685 submissions</div><div class="lbl">GSFF founding base via FilmFreeway · mandatory weekly updates for 100% of directors + explicit opt-in</div></div>
+      <div class="kpi"><div class="val">80 IN · 27 BR · 19 IR</div><div class="lbl">Live 250/250 nominal audit of Global South Top 250 (Dec 27–28, 2026) with co-production breakdown</div></div>
+      <div class="kpi"><div class="val">8 Languages + RTL</div><div class="lbl">PT, EN, ES, ZH, HI, TR, AR (RTL), FA (RTL) · Moka Reader tactile UI · Zero TMDB in AI (Wikidata CC0)</div></div>
     </div>
   </section>
 
   <section id="thesis" class="card">
-    <h2>1. Founding Thesis, Manifesto & The 14 Core Pillars</h2>
+    <h2>1. Founding Thesis, Positioning & The 14 Core Pillars</h2>
     <div class="grid-2">
       <div>
         <h3>Pillars 1 & 2 — Domain `binxd.com` & Priscila's Manifesto</h3>
-        <p class="muted"><strong>Final Name:</strong> Bin (`binxd.com`, verified AVAILABLE via Verisign RDAP on Dec 27, 2026; scheduled registration Dec 28 at 09:30 BRT on Cloudflare Registrar at US$ 11.17/year).</p>
-        <p class="muted"><strong>Manifesto (Dec 17, 2026, Global South News):</strong> <em>"Breaking colonial chains: a cry for freedom"</em> opens with "Valeu, Zumbi!", chronicles 155 submissions from 44 countries in GSFF's first 3 days, and cites ANCINE/OCA data (<em>Dangal</em>, <em>RRR</em>) to prove that <strong>the bottleneck today is information, not distribution</strong>. Guiding question: <em>"Why not build our own references?"</em></p>
+        <p class="muted"><strong>Name & Domain:</strong> Bin (<code>binxd.com</code>, verified available via Verisign RDAP on Dec 27, 2026; US$ 11.17/year on Cloudflare Registrar).</p>
+        <p class="muted"><strong>Founding Manifesto (Dec 17, 2026, Global South News):</strong> <em>"Breaking colonial chains: a cry for freedom"</em> opens with "Valeu, Zumbi!", logs 155 films from 44 countries in GSFF's first 3 days, and cites ANCINE/OCA data (<em>Dangal</em>, <em>RRR</em>) to prove that <strong>today's bottleneck is information, not distribution</strong>.</p>
         <h3>Pillars 3 & 4 — 8 Letterboxd Flaws & "Cannon Shot" Rule</h3>
-        <p class="muted"><strong>8 Flaws:</strong> (1) English-only UI; (2) 78.4% of All-Time Top 5,000 and 10/10 of Weekly Top 10 dominated by US films; (3) one-liner joke feed; (4) Global South invisibility; (5) TMDB dependency (prohibits AI/ML and unlicensed commercial use); (6) zero cross-language bridges; (7) no integrated cultural magazine; (8) NYT corporate capture & closed API. <em>Audit bonus:</em> Letterboxd's showtimes integration (Assemble) covers only 6 Anglophone countries.</p>
-        <p class="muted"><strong>Priority #1 Rule ("Cannon Shot"):</strong> any Global South film releasing simultaneously or within a tight coordinated window (≤30 days, like <em>Elephants in the Fog</em>'s 19-day Nepal–France rollout) across <strong>2+ countries</strong> automatically rises to the top of <strong>"Most Talked About"</strong>, above any generic popularity metric.</p>
+        <p class="muted"><strong>8 verified flaws:</strong> (1) English-only UI; (2) US/Hollywood-dominated discovery; (3) one-liner joke feed; (4) absence of Global South festival & distributor radar; (5) TMDB dependency (bars AI/ML and unlicensed commercial use); (6) zero cross-language bridges; (7) no integrated cultural magazine; (8) acquisition agreement by <em>The New York Times</em> (announced Dec 7, 2026, expected to close Q1 2027) & closed API. <em>Additional verified fact:</em> Letterboxd's cinema showtimes integration (Assemble) covers only 6 Anglophone countries.</p>
+        <p class="muted"><strong>Priority #1 ("Cannon Shot"):</strong> Global South films releasing simultaneously or within a coordinated window (≤30 days, such as <em>Elephants in the Fog</em>'s 19-day gap) across <strong>2+ territories</strong> automatically rise to the top of <strong>"Most Talked About"</strong>.</p>
       </div>
       <div>
-        <h3>Pillars 9, 10 & 11 — 11 Competitors, Legal Pipeline & Stack</h3>
-        <p class="muted"><strong>11 Mapped Competitors:</strong> Letterboxd, Douban (isolated in China), Kinopoisk (isolated in Russia), Filmarks (Japan), Watcha Pedia (South Korea), FilmAffinity (ES), SensCritique/AlloCiné (FR), Filmow (Brazil, dated), Gavetta/Relicário (early-stage Brazil), Peekr (Latam, ~12k downloads), AMDB (Arabic, 16k+ titles). <strong>Bin is the only platform connecting the entire Global South.</strong> <em>(Audit note: CineMundi 52% / 92 countries / 197 sites is flagged TO BE VERIFIED pending primary source link.)</em></p>
-        <p class="muted"><strong>100% Legal & Ethical Data Pipeline:</strong> Wikidata CC0 + Wikimedia Commons (per-file license audit) + festivals + public regulators (ANCINE/OCA) + free distributor/festival portal + verified community arrival button. SQL firewall <code>WHERE ai_allowed = true</code> (zero TMDB in AI).</p>
-        <p class="muted"><strong>Architecture & Design:</strong> Next.js App Router + TypeScript + Vercel (`projeto-bin.vercel.app` live!) + Supabase (`PostgreSQL + pgvector`) + Upstash Redis + 8 native languages with RTL + tactile <strong>Moka Reader</strong> inspired app UI (3 reading themes: Dark Cinema `#1B1410`, Warm Sepia, High Contrast; zero dated one-liner timeline).</p>
-        <h3>Pillars 13 & 14 — Cinetopia & Dec 28 Milestones</h3>
-        <p class="muted"><strong>Cinetopia SpA</strong> (RUT 76.539.508-9, Founder/CEO Anurag Chourasia, Calle Badajoz 100 Of. 502, Las Condes, Santiago, Chile): Latam sub-distributor for <em>King</em> (Montevideo screenings Dec 27 & 29). Official channel: <a href="https://www.cinetopia.cl/contactos/" target="_blank">cinetopia.cl/contactos/</a> (no public email/phone). Dec 28 schedule: 09:30 BRT register `binxd.com` · 10:00 BRT internal export of 685 GSFF submissions.</p>
+        <h3>Pillars 8 to 13 — GSFF 685, 11 Competitors, Architecture & Cinetopia</h3>
+        <p class="muted"><strong>GSFF + Bin Magazine:</strong> 685 FilmFreeway submissions; mandatory weekly status transparency for 100% of filmmakers (selected or not); strict explicit opt-in required prior to publishing any profile, Bin Magazine Issue #1 mini-review, or filmmaker contact link (FilmFreeway ToS Aug 13, 2026 + LGPD/GDPR compliant).</p>
+        <p class="muted"><strong>11 mapped competitors:</strong> Letterboxd, Douban (China), Kinopoisk (Russia), Filmarks (Japan), Watcha Pedia (Korea), FilmAffinity (ES), SensCritique/AlloCiné (FR), Filmow (BR), Gavetta/Relicário (BR), Peekr (Latam, ~12k downloads), AMDB (Arabic, 16k+ titles). Regional platforms remain siloed; Bin connects the entire Global South. <em>(The unverified "CineMundi 52%" claim has been removed from factual statements pending primary source verification.)</em></p>
+        <p class="muted"><strong>Stack & Live Prototype:</strong> Next.js + Vercel (<a href="https://projeto-bin.vercel.app" target="_blank">projeto-bin.vercel.app</a>) + Supabase (PostgreSQL/pgvector) + Redis + Wikidata CC0 (<code>WHERE ai_allowed = true</code>) + tactile <strong>Moka Reader</strong> inspired reading UX.</p>
+        <p class="muted"><strong>Cinetopia SpA:</strong> RUT 76.539.508-9, CEO Anurag Chourasia, Calle Badajoz 100 Of. 502, Las Condes, Santiago (Chile) · <a href="https://www.cinetopia.cl/contactos/" target="_blank">cinetopia.cl/contactos/</a>.</p>
       </div>
     </div>
   </section>
 
   <section id="charts" class="card">
-    <h2>2. Interactive Charts — Market Share, Global South & Case Studies</h2>
-
+    <h2>2. Interactive Charts — Traffic, Global South Top 250 & Audited Case Studies</h2>
     <div class="grid-2">
       <div class="chart-box">
         <h3>Letterboxd Global Traffic by Country (Nov 2026)</h3>
@@ -136,35 +133,16 @@ footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--border);font-
 <div class='bar-row'><div>Canada (#3)</div><div class='bar-track'><div class='bar-fill green' style='width:13.6%'></div></div><div style='text-align:right;font-weight:700'>4.75%</div></div>
 <div class='bar-row'><div>Brazil (#4)</div><div class='bar-track'><div class='bar-fill green' style='width:12.7%'></div></div><div style='text-align:right;font-weight:700'>4.44%</div></div>
 <div class='bar-row'><div>France (#5)</div><div class='bar-track'><div class='bar-fill green' style='width:11.6%'></div></div><div style='text-align:right;font-weight:700'>4.06%</div></div></div>
-        <p class="muted" style="font-size:11px;margin-top:8px">Estimated users (35M base): Brazil 1.6–2.3M · India 1.5–1.7M · China blocked/VPN-only (GreatFire.org).</p>
+        <p class="muted" style="font-size:11px;margin-top:8px">Estimated users (35M base): Brazil 1.6–2.3M · India 1.5–1.7M · China blocked/VPN-only (GreatFire.org). Checked Dec 27, 2026.</p>
       </div>
 
       <div class="chart-box">
-        <h3>Brazil × India × China × Russia Comparison</h3>
+        <h3>Global South Top 250 by Country — Live Audit vs List Header</h3>
         <div class="tabs">
-          <button class="tab-btn active" onclick="switchChart('bic','bic-cat',this)">Letterboxd Catalog</button>
-          <button class="tab-btn" onclick="switchChart('bic','bic-5k',this)">All-Time Top 5,000 Popular</button>
+          <button class="tab-btn active" onclick="switchChart('gs','gs-live',this)">Live 250/250 Audit (Dec 27)</button>
+          <button class="tab-btn" onclick="switchChart('gs','gs-hdr',this)">Official Header (Dec 2)</button>
         </div>
-        <div id="bic-cat" data-group="bic"><div class='bar-row'><div>India (country)</div><div class='bar-track'><div class='bar-fill green' style='width:90.4%'></div></div><div style='text-align:right;font-weight:700'>31,654</div></div>
-<div class='bar-row'><div>Russia+USSR</div><div class='bar-track'><div class='bar-fill green' style='width:84.9%'></div></div><div style='text-align:right;font-weight:700'>29,727</div></div>
-<div class='bar-row'><div>Brazil (country)</div><div class='bar-track'><div class='bar-fill green' style='width:73.4%'></div></div><div style='text-align:right;font-weight:700'>25,701</div></div>
-<div class='bar-row'><div>China (country)</div><div class='bar-track'><div class='bar-fill green' style='width:48.6%'></div></div><div style='text-align:right;font-weight:700'>16,999</div></div></div>
-        <div id="bic-5k" data-group="bic" style="display:none"><div class='bar-row'><div>USA (78.4%)</div><div class='bar-track'><div class='bar-fill saffron' style='width:98.0%'></div></div><div style='text-align:right;font-weight:700'>3,920 (78.4%)</div></div>
-<div class='bar-row'><div>Chinese lang*</div><div class='bar-track'><div class='bar-fill saffron' style='width:0.8%'></div></div><div style='text-align:right;font-weight:700'>33 (0.66%)</div></div>
-<div class='bar-row'><div>Brazil (24)</div><div class='bar-track'><div class='bar-fill saffron' style='width:0.6%'></div></div><div style='text-align:right;font-weight:700'>24 (0.48%)</div></div>
-<div class='bar-row'><div>India actual (20)</div><div class='bar-track'><div class='bar-fill saffron' style='width:0.5%'></div></div><div style='text-align:right;font-weight:700'>20 (0.40%)</div></div>
-<div class='bar-row'><div>Russian lang*</div><div class='bar-track'><div class='bar-fill saffron' style='width:0.4%'></div></div><div style='text-align:right;font-weight:700'>17 (0.34%)</div></div></div>
-        <p class="muted" style="font-size:11px;margin-top:8px">*By language: PT 44,834 · HI 11,559 · ZH 42,452 · RU 30,081 (live catalog counters behind Cloudflare 403 — TO BE VERIFIED in browser).</p>
-      </div>
-    </div>
-
-    <div class="chart-box">
-      <h3>Global South Top 250 by Country — Live Audit (Dec 27) vs List Header (Dec 2)</h3>
-      <div class="tabs">
-        <button class="tab-btn active" onclick="switchChart('gs','gs-live',this)">Live 250/250 Audit (Dec 27, 2026)</button>
-        <button class="tab-btn" onclick="switchChart('gs','gs-hdr',this)">Official List Header (Dec 2, 2026)</button>
-      </div>
-      <div id="gs-live" data-group="gs"><div class='bar-row'><div>#1 India (hdr 77)</div><div class='bar-track'><div class='bar-fill saffron' style='width:94.1%'></div></div><div style='text-align:right;font-weight:700'>80 (32.0%)</div></div>
+        <div id="gs-live" data-group="gs"><div class='bar-row'><div>#1 India (hdr 77)</div><div class='bar-track'><div class='bar-fill saffron' style='width:94.1%'></div></div><div style='text-align:right;font-weight:700'>80 (32.0%)</div></div>
 <div class='bar-row'><div>#2 Brazil (hdr 30)</div><div class='bar-track'><div class='bar-fill saffron' style='width:31.8%'></div></div><div style='text-align:right;font-weight:700'>27 (10.8%)</div></div>
 <div class='bar-row'><div>#3 Iran (hdr 21)</div><div class='bar-track'><div class='bar-fill saffron' style='width:22.4%'></div></div><div style='text-align:right;font-weight:700'>19 (7.6%)</div></div>
 <div class='bar-row'><div>#4 China (hdr 16)</div><div class='bar-track'><div class='bar-fill saffron' style='width:21.2%'></div></div><div style='text-align:right;font-weight:700'>18 (7.2%)</div></div>
@@ -175,7 +153,7 @@ footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--border);font-
 <div class='bar-row'><div>#9 Argentina (hdr 12)</div><div class='bar-track'><div class='bar-fill saffron' style='width:10.6%'></div></div><div style='text-align:right;font-weight:700'>9 (3.6%)</div></div>
 <div class='bar-row'><div>#9 Turkey (hdr 12)</div><div class='bar-track'><div class='bar-fill saffron' style='width:10.6%'></div></div><div style='text-align:right;font-weight:700'>9 (3.6%)</div></div>
 <div class='bar-row'><div>#11 Algeria</div><div class='bar-track'><div class='bar-fill saffron' style='width:5.9%'></div></div><div style='text-align:right;font-weight:700'>5 (2.0%)</div></div></div>
-      <div id="gs-hdr" data-group="gs" style="display:none"><div class='bar-row'><div>#1 India</div><div class='bar-track'><div class='bar-fill green' style='width:90.6%'></div></div><div style='text-align:right;font-weight:700'>77 (30.8%)</div></div>
+        <div id="gs-hdr" data-group="gs" style="display:none"><div class='bar-row'><div>#1 India</div><div class='bar-track'><div class='bar-fill green' style='width:90.6%'></div></div><div style='text-align:right;font-weight:700'>77 (30.8%)</div></div>
 <div class='bar-row'><div>#2 Brazil</div><div class='bar-track'><div class='bar-fill green' style='width:35.3%'></div></div><div style='text-align:right;font-weight:700'>30 (12.0%)</div></div>
 <div class='bar-row'><div>#3 Iran</div><div class='bar-track'><div class='bar-fill green' style='width:24.7%'></div></div><div style='text-align:right;font-weight:700'>21 (8.4%)</div></div>
 <div class='bar-row'><div>#4 China</div><div class='bar-track'><div class='bar-fill green' style='width:18.8%'></div></div><div style='text-align:right;font-weight:700'>16 (6.4%)</div></div>
@@ -185,194 +163,226 @@ footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--border);font-
 <div class='bar-row'><div>#7 Argentina</div><div class='bar-track'><div class='bar-fill green' style='width:14.1%'></div></div><div style='text-align:right;font-weight:700'>12 (4.8%)</div></div>
 <div class='bar-row'><div>#7 Philippines</div><div class='bar-track'><div class='bar-fill green' style='width:14.1%'></div></div><div style='text-align:right;font-weight:700'>12 (4.8%)</div></div>
 <div class='bar-row'><div>#10 Algeria</div><div class='bar-track'><div class='bar-fill green' style='width:5.9%'></div></div><div style='text-align:right;font-weight:700'>5 (2.0%)</div></div></div>
-      <p class="muted" style="font-size:11px;margin-top:8px">*USSR entries represent Caucasus & Central Asia only (e.g., 13 Georgian-language titles). Russia, Belarus, Ukraine, HK, and Taiwan are excluded by curator diversity rule.</p>
+      </div>
     </div>
 
     <div class="grid-2">
       <div class="chart-box">
-        <h3>Case Study: <em>King</em> (2026, India) — Real Attendance vs Letterboxd Gap</h3>
+        <h3>Case Study: <em>King</em> (2026, India) — Real Admissions vs Letterboxd</h3>
         <div class='bar-row'><div>India 4 days (Sacnilk)</div><div class='bar-track'><div class='bar-fill saffron' style='width:97.9%'></div></div><div style='text-align:right;font-weight:700'>6.66M</div></div>
 <div class='bar-row'><div>Global 3 days (est.)</div><div class='bar-track'><div class='bar-fill saffron' style='width:93.2%'></div></div><div style='text-align:right;font-weight:700'>6.25–6.42M</div></div>
 <div class='bar-row'><div>India 3 days (Sacnilk)</div><div class='bar-track'><div class='bar-fill saffron' style='width:76.2%'></div></div><div style='text-align:right;font-weight:700'>5.18M</div></div>
-<div class='bar-row'><div>Letterboxd Ratings</div><div class='bar-track'><div class='bar-fill saffron' style='width:0.1%'></div></div><div style='text-align:right;font-weight:700'>9,485 (0.14%)</div></div>
-        <p class="muted" style="font-size:12px;margin-top:8px">65+ countries Dec 24 · ₹251–257.75 cr (3d) → <strong>₹313–314 cr (4d)</strong> · US$ 10.30–12.5M overseas · real India avg ticket ₹304.33 (~US$ 3.27) · live LB <strong>2.28/5</strong> (9,485 ratings) · Montevideo Dec 27 & 29 (Cinetopia) · zero Brazil theatrical release.</p>
+<div class='bar-row'><div>Letterboxd Ratings</div><div class='bar-track'><div class='bar-fill saffron' style='width:0.1%'></div></div><div style='text-align:right;font-weight:700'>9,485</div></div>
+        <p class="muted" style="font-size:12px;margin-top:8px">Opened Dec 24 (~5,500 India screens) · 6,658,583 4-day India tickets (Sacnilk) · ₹313–314 cr 4-day global gross · Montevideo Dec 27 & 29 (Cinetopia / Cine Uruguay) · no Brazil release · LB 2.28/5 (9,485 ratings Dec 27).</p>
       </div>
-
       <div class="chart-box">
-        <h3>Case Study: <em>Elephants in the Fog</em> (2026) — Official "Cannon Shot" Benchmark</h3>
-        <div class='bar-row'><div>2-Market Total</div><div class='bar-track'><div class='bar-fill green' style='width:96.2%'></div></div><div style='text-align:right;font-weight:700'>120k+</div></div>
-<div class='bar-row'><div>France (Sep 23)</div><div class='bar-track'><div class='bar-fill green' style='width:65.4%'></div></div><div style='text-align:right;font-weight:700'>81–89k</div></div>
-<div class='bar-row'><div>Nepal (Sep 04)</div><div class='bar-track'><div class='bar-fill green' style='width:29.0%'></div></div><div style='text-align:right;font-weight:700'>37–38k</div></div>
-<div class='bar-row'><div>Letterboxd Ratings</div><div class='bar-track'><div class='bar-fill green' style='width:7.5%'></div></div><div style='text-align:right;font-weight:700'>9,723</div></div>
-        <p class="muted" style="font-size:12px;margin-top:8px">Nepal + Brazil + France + Germany + Norway co-production · Cannes Un Certain Regard Jury Prize · <strong>19-day gap</strong> between Nepal (Sep 4, NPR 13.19M) and France (Sep 23, 81–89k) · LB <strong>3.88/5</strong> (9,723 ratings) · <strong>#21</strong> in Top 25 Underseen 2026 (live verified) · Brazil Q1 2027 (Imovision).</p>
+        <h3>Case Study: <em>Elephants in the Fog</em> (2026) — Separated Data (France × Nepal)</h3>
+        <div class='bar-row'><div>Measured Minimum Sum</div><div class='bar-track'><div class='bar-fill green' style='width:94.8%'></div></div><div style='text-align:right;font-weight:700'>113,710+</div></div>
+<div class='bar-row'><div>France (5 wks, Oct 28)</div><div class='bar-track'><div class='bar-fill green' style='width:67.1%'></div></div><div style='text-align:right;font-weight:700'>80,574</div></div>
+<div class='bar-row'><div>Nepal (FDB measured)</div><div class='bar-track'><div class='bar-fill green' style='width:27.6%'></div></div><div style='text-align:right;font-weight:700'>33,136</div></div>
+<div class='bar-row'><div>France (Wk 1, 108 scr.)</div><div class='bar-track'><div class='bar-fill green' style='width:23.7%'></div></div><div style='text-align:right;font-weight:700'>28,390</div></div>
+<div class='bar-row'><div>Letterboxd Ratings</div><div class='bar-track'><div class='bar-fill green' style='width:8.1%'></div></div><div style='text-align:right;font-weight:700'>9,723</div></div>
+        <p class="muted" style="font-size:12px;margin-top:8px">Audited non-inflated floor: France 80,574 (5 wks by Oct 28) + Nepal 33,136 measured (FDB Nepal) = 113,710+ measured admissions (see full forensic breakdown below).</p>
       </div>
     </div>
   </section>
 
-  <section id="audit" class="card">
-    <h2>3. 100% Data Audit — 5 Critical Findings (Zero-Invention Rule)</h2>
+  <section id="elephants" class="card">
+    <h2>3. Forensic Audit — <em>Elephants in the Fog</em> (France × Nepal Separated)</h2>
     <div class="alert-box">
-      <strong>Finding 1 (Internal Dossier Conflict — Weekly Top 20):</strong> Block 9 states "100% of Weekly Top 20 dominated by Hollywood/English", yet all 4 non-US films are live and trending on Letterboxd: <em>La Bola Negra</em> (ES/FR, 4.44/5, 582,627 ratings, <strong>#17</strong> on MDBList Popular), <em>Godzilla Minus Zero</em> (JP, 3.97/5, 476,946 ratings), <em>Baththa</em> (IN/Tamil, 4.19/5, 73,010 ratings, <strong>#55</strong> in Global South Top 250), and <em>Main Vaapas Aaunga</em> (IN/Hindi, 3.98/5, 36,247 ratings). <em>Avengers: Doomsday</em>'s record of <strong>1M logs in 4 days</strong> is confirmed (now 2,439,043 ratings; <em>Dune: Part Three</em> 1,450,716 ratings).
-    </div>
-    <div class="ok-box">
-      <strong>Finding 2 (Positive Live Delta on Global South Top 250):</strong> Dec 2 header cited India 77 / Brazil 30 / Iran 21 / China 16 / Egypt 16. Our live 250/250 JSON-LD audit on Dec 27 proves: <strong>India 80 (32.0%)</strong>, <strong>Brazil 27 (10.8%)</strong>, <strong>Iran 19 (7.6% — holds #3)</strong>, <strong>China 18 (7.2% — ahead of Egypt)</strong>, Mexico 14, Philippines 12, Egypt 12. Both snapshots are reported transparently.
-    </div>
-    <div class="alert-box">
-      <strong>Finding 3 (Items Flagged TO BE VERIFIED Before External Pitch):</strong> (a) <em>CineMundi</em> study (92 countries, 197 sites, 52% = 43/83) has no public web source located yet; (b) exact 2017 jump "15.96M to 30M+ ratings" lacks an open primary source; (c) <em>King</em> 105-territories canvas is behind Cursor login; (d) Letterboxd <code>/films/popular/*</code> and <code>/films/country/*</code> return HTTP 403 Cloudflare (zero invented positions).
-    </div>
-  </section>
-
-  <section id="lists" class="card">
-    <h2>4. Full Film-by-Film Lists (With Exact Positions)</h2>
-
-    <h3>4.1 ALL 80 Indian Films in the Global South Top 250 (100% Live Verified Dec 27, 2026)</h3>
-    <p class="muted">Source: <code>letterboxd.com/official/list/top-250-global-south-films/</code> + live JSON-LD across all 250 films. (77 in Dec 2 header; 80 verified live — Tamil 25, Hindi 19, Bengali 14, Malayalam 13, Telugu 9.)</p>
-    <input id="q-in" class="search-input" placeholder="Search all 80 Indian films by title, director, or language..." oninput="filterTable('q-in','tbl-in')"/>
-    <span class="muted" style="margin-left:10px">Showing <strong id="tbl-in-count">80</strong> of 80 films</span>
-    <div class="table-wrap">
-      <table id="tbl-in">
-        <thead><tr><th># IN</th><th>Top 250</th><th>Title (Year)</th><th>Director</th><th>Language</th><th>Rating</th><th>Ratings</th><th>Countries</th></tr></thead>
-        <tbody><tr><td>1</td><td><strong>#10</strong></td><td><a href='https://letterboxd.com/film/apur-sansar/' target='_blank' rel='noopener'>Apur Sansar (1959)</a></td><td>Satyajit Ray</td><td>Bengali, Bangla</td><td>★ 4.38</td><td>37,257</td><td>India</td></tr>
-<tr><td>2</td><td><strong>#17</strong></td><td><a href='https://letterboxd.com/film/pather-panchali/' target='_blank' rel='noopener'>Pather Panchali (1955)</a></td><td>Satyajit Ray</td><td>—</td><td>★ 4.32</td><td>80,256</td><td>India</td></tr>
-<tr><td>3</td><td><strong>#19</strong></td><td><a href='https://letterboxd.com/film/kadaisi-vivasayi/' target='_blank' rel='noopener'>Kadaisi Vivasayi (2021)</a></td><td>M. Manikandan</td><td>—</td><td>★ 4.29</td><td>15,204</td><td>India</td></tr>
-<tr><td>4</td><td><strong>#20</strong></td><td><a href='https://letterboxd.com/film/nayakan/' target='_blank' rel='noopener'>Nayakan (1987)</a></td><td>Mani Ratnam</td><td>Tamil</td><td>★ 4.27</td><td>25,505</td><td>India</td></tr>
-<tr><td>5</td><td><strong>#22</strong></td><td><a href='https://letterboxd.com/film/anbe-sivam/' target='_blank' rel='noopener'>Anbe Sivam (2003)</a></td><td>Sundar C</td><td>—</td><td>★ 4.26</td><td>19,445</td><td>India</td></tr>
-<tr><td>6</td><td><strong>#23</strong></td><td><a href='https://letterboxd.com/film/aparajito/' target='_blank' rel='noopener'>Aparajito (1956)</a></td><td>Satyajit Ray</td><td>Bengali, Bangla</td><td>★ 4.26</td><td>37,596</td><td>India</td></tr>
-<tr><td>7</td><td><strong>#25</strong></td><td><a href='https://letterboxd.com/film/meiyazhagan/' target='_blank' rel='noopener'>Meiyazhagan (2024)</a></td><td>C. Prem Kumar</td><td>—</td><td>★ 4.26</td><td>66,254</td><td>India</td></tr>
-<tr><td>8</td><td><strong>#26</strong></td><td><a href='https://letterboxd.com/film/the-big-city/' target='_blank' rel='noopener'>The Big City (1963)</a></td><td>Satyajit Ray</td><td>Bengali, Bangla</td><td>★ 4.25</td><td>16,345</td><td>India</td></tr>
-<tr><td>9</td><td><strong>#31</strong></td><td><a href='https://letterboxd.com/film/vada-chennai/' target='_blank' rel='noopener'>Vada Chennai (2018)</a></td><td>Vetrimaaran</td><td>—</td><td>★ 4.24</td><td>35,135</td><td>India</td></tr>
-<tr><td>10</td><td><strong>#35</strong></td><td><a href='https://letterboxd.com/film/virumaandi/' target='_blank' rel='noopener'>Virumaandi (2004)</a></td><td>Kamal Haasan</td><td>—</td><td>★ 4.24</td><td>14,053</td><td>India</td></tr>
-<tr><td>11</td><td><strong>#46</strong></td><td><a href='https://letterboxd.com/film/thalapathi/' target='_blank' rel='noopener'>Thalapathi (1991)</a></td><td>Mani Ratnam</td><td>—</td><td>★ 4.21</td><td>20,250</td><td>India</td></tr>
-<tr><td>12</td><td><strong>#47</strong></td><td><a href='https://letterboxd.com/film/pariyerum-perumal/' target='_blank' rel='noopener'>Pariyerum Perumal (2018)</a></td><td>Mari Selvaraj</td><td>—</td><td>★ 4.22</td><td>15,351</td><td>India</td></tr>
-<tr><td>13</td><td><strong>#48</strong></td><td><a href='https://letterboxd.com/film/kumbalangi-nights/' target='_blank' rel='noopener'>Kumbalangi Nights (2019)</a></td><td>Madhu C. Narayanan</td><td>Malayalam</td><td>★ 4.21</td><td>37,641</td><td>India</td></tr>
-<tr><td>14</td><td><strong>#49</strong></td><td><a href='https://letterboxd.com/film/kireedam-1989/' target='_blank' rel='noopener'>Kireedam (1989)</a></td><td>Sibi Malayil</td><td>—</td><td>★ 4.23</td><td>6,948</td><td>India</td></tr>
-<tr><td>15</td><td><strong>#51</strong></td><td><a href='https://letterboxd.com/film/rrr/' target='_blank' rel='noopener'>RRR (2022)</a></td><td>S. S. Rajamouli</td><td>Telugu</td><td>★ 4.20</td><td>385,221</td><td>India</td></tr>
-<tr><td>16</td><td><strong>#53</strong></td><td><a href='https://letterboxd.com/film/gangs-of-wasseypur-part-2/' target='_blank' rel='noopener'>Gangs of Wasseypur – Part 2 (2012)</a></td><td>Anurag Kashyap</td><td>—</td><td>★ 4.20</td><td>37,754</td><td>India</td></tr>
-<tr><td>17</td><td><strong>#54</strong></td><td><a href='https://letterboxd.com/film/satluj-2026/' target='_blank' rel='noopener'>Satluj (2026)</a></td><td>Honey Trehan</td><td>Hindi</td><td>★ 4.20</td><td>9,795</td><td>India</td></tr>
-<tr><td>18</td><td><strong>#55</strong></td><td><a href='https://letterboxd.com/film/baththa/' target='_blank' rel='noopener'>Baththa (2026)</a></td><td>Balaji Tharaneetharan</td><td>—</td><td>★ 4.19</td><td>73,007</td><td>India</td></tr>
-<tr><td>19</td><td><strong>#61</strong></td><td><a href='https://letterboxd.com/film/pyaasa/' target='_blank' rel='noopener'>Pyaasa (1957)</a></td><td>Guru Dutt</td><td>—</td><td>★ 4.19</td><td>16,553</td><td>India</td></tr>
-<tr><td>20</td><td><strong>#62</strong></td><td><a href='https://letterboxd.com/film/3-idiots/' target='_blank' rel='noopener'>3 Idiots (2009)</a></td><td>Rajkumar Hirani</td><td>Hindi</td><td>★ 4.19</td><td>264,601</td><td>India</td></tr>
-<tr><td>21</td><td><strong>#64</strong></td><td><a href='https://letterboxd.com/film/c-o-kancharapalem/' target='_blank' rel='noopener'>C/o Kancharapalem (2018)</a></td><td>Venkatesh Maha</td><td>—</td><td>★ 4.19</td><td>7,944</td><td>India</td></tr>
-<tr><td>22</td><td><strong>#71</strong></td><td><a href='https://letterboxd.com/film/charulata/' target='_blank' rel='noopener'>Charulata (1964)</a></td><td>Satyajit Ray</td><td>Bengali, Bangla</td><td>★ 4.17</td><td>20,883</td><td>India</td></tr>
-<tr><td>23</td><td><strong>#75</strong></td><td><a href='https://letterboxd.com/film/mayabazar-1957/' target='_blank' rel='noopener'>Mayabazar (1957)</a></td><td>Kadiri Venkata Reddy</td><td>Telugu</td><td>★ 4.19</td><td>4,511</td><td>India</td></tr>
-<tr><td>24</td><td><strong>#76</strong></td><td><a href='https://letterboxd.com/film/iddaru/' target='_blank' rel='noopener'>Iruvar (1997)</a></td><td>Mani Ratnam</td><td>—</td><td>★ 4.17</td><td>12,682</td><td>India</td></tr>
-<tr><td>25</td><td><strong>#83</strong></td><td><a href='https://letterboxd.com/film/12th-fail/' target='_blank' rel='noopener'>12th Fail (2023)</a></td><td>Vidhu Vinod Chopra</td><td>Hindi</td><td>★ 4.16</td><td>83,360</td><td>India</td></tr>
-<tr><td>26</td><td><strong>#84</strong></td><td><a href='https://letterboxd.com/film/dorothy-2026/' target='_blank' rel='noopener'>Dorothy (2026)</a></td><td>Karthik Subbaraj</td><td>—</td><td>★ 4.16</td><td>65,938</td><td>India</td></tr>
-<tr><td>27</td><td><strong>#90</strong></td><td><a href='https://letterboxd.com/film/the-hero-1966/' target='_blank' rel='noopener'>The Hero (1966)</a></td><td>Satyajit Ray</td><td>Bengali, Bangla</td><td>★ 4.15</td><td>14,636</td><td>India</td></tr>
-<tr><td>28</td><td><strong>#103</strong></td><td><a href='https://letterboxd.com/film/jersey/' target='_blank' rel='noopener'>Jersey (2019)</a></td><td>Gowtam Tinnanuri</td><td>—</td><td>★ 4.14</td><td>27,374</td><td>India</td></tr>
-<tr><td>29</td><td><strong>#104</strong></td><td><a href='https://letterboxd.com/film/udaan/' target='_blank' rel='noopener'>Udaan (2010)</a></td><td>Vikramaditya Motwane</td><td>—</td><td>★ 4.13</td><td>25,744</td><td>India</td></tr>
-<tr><td>30</td><td><strong>#106</strong></td><td><a href='https://letterboxd.com/film/aaranya-kaandam/' target='_blank' rel='noopener'>Aaranya Kaandam (2011)</a></td><td>Thiagarajan Kumararaja</td><td>—</td><td>★ 4.14</td><td>10,137</td><td>India</td></tr>
-<tr><td>31</td><td><strong>#111</strong></td><td><a href='https://letterboxd.com/film/the-kingdom-of-diamonds/' target='_blank' rel='noopener'>The Kingdom of Diamonds (1980)</a></td><td>Satyajit Ray</td><td>—</td><td>★ 4.13</td><td>3,200</td><td>India</td></tr>
-<tr><td>32</td><td><strong>#114</strong></td><td><a href='https://letterboxd.com/film/hey-ram/' target='_blank' rel='noopener'>Hey Ram (2000)</a></td><td>Kamal Haasan</td><td>Tamil</td><td>★ 4.12</td><td>13,154</td><td>India</td></tr>
-<tr><td>33</td><td><strong>#115</strong></td><td><a href='https://letterboxd.com/film/panchatanthiram/' target='_blank' rel='noopener'>Panchatanthiram (2002)</a></td><td>K. S. Ravikumar</td><td>—</td><td>★ 4.12</td><td>11,052</td><td>India</td></tr>
-<tr><td>34</td><td><strong>#116</strong></td><td><a href='https://letterboxd.com/film/kannathil-muthamittal/' target='_blank' rel='noopener'>Kannathil Muthamittal (2002)</a></td><td>Mani Ratnam</td><td>Tamil</td><td>★ 4.12</td><td>11,060</td><td>India</td></tr>
-<tr><td>35</td><td><strong>#117</strong></td><td><a href='https://letterboxd.com/film/goopy-gyne-bagha-byne/' target='_blank' rel='noopener'>Goopy Gyne Bagha Byne (1969)</a></td><td>Satyajit Ray</td><td>—</td><td>★ 4.12</td><td>3,438</td><td>India</td></tr>
-<tr><td>36</td><td><strong>#118</strong></td><td><a href='https://letterboxd.com/film/pudhupettai/' target='_blank' rel='noopener'>Pudhupettai (2006)</a></td><td>Selvaraghavan</td><td>—</td><td>★ 4.12</td><td>11,620</td><td>India</td></tr>
-<tr><td>37</td><td><strong>#120</strong></td><td><a href='https://letterboxd.com/film/visaranai/' target='_blank' rel='noopener'>Visaranai (2015)</a></td><td>Vetrimaaran</td><td>Tamil</td><td>★ 4.12</td><td>13,115</td><td>India</td></tr>
-<tr><td>38</td><td><strong>#121</strong></td><td><a href='https://letterboxd.com/film/aattam/' target='_blank' rel='noopener'>Aattam (2023)</a></td><td>Anand Ekarshi</td><td>—</td><td>★ 4.11</td><td>17,859</td><td>India</td></tr>
-<tr><td>39</td><td><strong>#124</strong></td><td><a href='https://letterboxd.com/film/drishyam/' target='_blank' rel='noopener'>Drishyam (2013)</a></td><td>Jeethu Joseph</td><td>—</td><td>★ 4.11</td><td>20,651</td><td>India</td></tr>
-<tr><td>40</td><td><strong>#126</strong></td><td><a href='https://letterboxd.com/film/masaan/' target='_blank' rel='noopener'>Masaan (2015)</a></td><td>Neeraj Ghaywan</td><td>—</td><td>★ 4.11</td><td>35,957</td><td>France, India</td></tr>
-<tr><td>41</td><td><strong>#129</strong></td><td><a href='https://letterboxd.com/film/like-stars-on-earth/' target='_blank' rel='noopener'>Like Stars on Earth (2007)</a></td><td>Aamir Khan</td><td>—</td><td>★ 4.11</td><td>141,211</td><td>India</td></tr>
-<tr><td>42</td><td><strong>#132</strong></td><td><a href='https://letterboxd.com/film/nadodikkattu/' target='_blank' rel='noopener'>Nadodikkattu (1987)</a></td><td>Sathyan Anthikad</td><td>—</td><td>★ 4.12</td><td>6,204</td><td>India</td></tr>
-<tr><td>43</td><td><strong>#133</strong></td><td><a href='https://letterboxd.com/film/premam/' target='_blank' rel='noopener'>Premam (2015)</a></td><td>Alphonse Puthren</td><td>Malayalam</td><td>★ 4.10</td><td>30,250</td><td>India</td></tr>
-<tr><td>44</td><td><strong>#134</strong></td><td><a href='https://letterboxd.com/film/eemayau/' target='_blank' rel='noopener'>Ee.Ma.Yau. (2018)</a></td><td>Lijo Jose Pellissery</td><td>—</td><td>★ 4.10</td><td>7,280</td><td>India</td></tr>
-<tr><td>45</td><td><strong>#137</strong></td><td><a href='https://letterboxd.com/film/devi/' target='_blank' rel='noopener'>Devi (1960)</a></td><td>Satyajit Ray</td><td>—</td><td>★ 4.10</td><td>18,803</td><td>India</td></tr>
-<tr><td>46</td><td><strong>#140</strong></td><td><a href='https://letterboxd.com/film/the-lunchbox/' target='_blank' rel='noopener'>The Lunchbox (2013)</a></td><td>Ritesh Batra</td><td>Hindi</td><td>★ 4.10</td><td>101,472</td><td>France, Germany, India, USA</td></tr>
-<tr><td>47</td><td><strong>#146</strong></td><td><a href='https://letterboxd.com/film/peranbu/' target='_blank' rel='noopener'>Peranbu (2018)</a></td><td>Ram</td><td>—</td><td>★ 4.10</td><td>8,940</td><td>India</td></tr>
-<tr><td>48</td><td><strong>#147</strong></td><td><a href='https://letterboxd.com/film/ship-of-theseus/' target='_blank' rel='noopener'>Ship of Theseus (2012)</a></td><td>Anand Gandhi</td><td>Hindi</td><td>★ 4.10</td><td>8,247</td><td>India</td></tr>
-<tr><td>49</td><td><strong>#153</strong></td><td><a href='https://letterboxd.com/film/vaaranam-aayiram/' target='_blank' rel='noopener'>Vaaranam Aayiram (2008)</a></td><td>Gautham Vasudev Menon</td><td>—</td><td>★ 4.09</td><td>19,741</td><td>India</td></tr>
-<tr><td>50</td><td><strong>#158</strong></td><td><a href='https://letterboxd.com/film/jigarthanda/' target='_blank' rel='noopener'>Jigarthanda (2014)</a></td><td>Karthik Subbaraj</td><td>—</td><td>★ 4.09</td><td>17,244</td><td>India</td></tr>
-<tr><td>51</td><td><strong>#160</strong></td><td><a href='https://letterboxd.com/film/homebound-2025/' target='_blank' rel='noopener'>Homebound (2025)</a></td><td>Neeraj Ghaywan</td><td>Hindi</td><td>★ 4.09</td><td>54,774</td><td>India, USA, France</td></tr>
-<tr><td>52</td><td><strong>#162</strong></td><td><a href='https://letterboxd.com/film/ee-nagaraniki-emaindi/' target='_blank' rel='noopener'>Ee Nagaraniki Emaindi? (2018)</a></td><td>Tharun Bhascker</td><td>—</td><td>★ 4.09</td><td>14,427</td><td>India</td></tr>
-<tr><td>53</td><td><strong>#166</strong></td><td><a href='https://letterboxd.com/film/super-deluxe/' target='_blank' rel='noopener'>Super Deluxe (2019)</a></td><td>Thiagarajan Kumararaja</td><td>Tamil</td><td>★ 4.08</td><td>31,260</td><td>India</td></tr>
-<tr><td>54</td><td><strong>#167</strong></td><td><a href='https://letterboxd.com/film/nuvvu-naaku-nachav/' target='_blank' rel='noopener'>Nuvvu Naaku Nachav (2001)</a></td><td>K. Vijaya Bhaskar</td><td>—</td><td>★ 4.10</td><td>5,932</td><td>India</td></tr>
-<tr><td>55</td><td><strong>#168</strong></td><td><a href='https://letterboxd.com/film/the-adversary/' target='_blank' rel='noopener'>The Adversary (1970)</a></td><td>Satyajit Ray</td><td>—</td><td>★ 4.07</td><td>3,627</td><td>India</td></tr>
-<tr><td>56</td><td><strong>#176</strong></td><td><a href='https://letterboxd.com/film/haider/' target='_blank' rel='noopener'>Haider (2014)</a></td><td>Vishal Bhardwaj</td><td>—</td><td>★ 4.07</td><td>31,429</td><td>India</td></tr>
-<tr><td>57</td><td><strong>#182</strong></td><td><a href='https://letterboxd.com/film/satya/' target='_blank' rel='noopener'>Satya (1998)</a></td><td>Ram Gopal Varma</td><td>Hindi</td><td>★ 4.07</td><td>12,037</td><td>India</td></tr>
-<tr><td>58</td><td><strong>#185</strong></td><td><a href='https://letterboxd.com/film/bangalore-days/' target='_blank' rel='noopener'>Bangalore Days (2014)</a></td><td>Anjali Menon</td><td>Malayalam</td><td>★ 4.07</td><td>32,055</td><td>India</td></tr>
-<tr><td>59</td><td><strong>#187</strong></td><td><a href='https://letterboxd.com/film/manichitrathazhu/' target='_blank' rel='noopener'>Manichitrathazhu (1993)</a></td><td>Fazil</td><td>Malayalam</td><td>★ 4.07</td><td>14,588</td><td>India</td></tr>
-<tr><td>60</td><td><strong>#188</strong></td><td><a href='https://letterboxd.com/film/velaiyilla-pattathari/' target='_blank' rel='noopener'>Velaiyilla Pattathari (2014)</a></td><td>R. Velraj</td><td>—</td><td>★ 4.07</td><td>17,120</td><td>India</td></tr>
-<tr><td>61</td><td><strong>#189</strong></td><td><a href='https://letterboxd.com/film/athadu/' target='_blank' rel='noopener'>Athadu (2005)</a></td><td>Trivikram Srinivas</td><td>—</td><td>★ 4.07</td><td>14,934</td><td>India</td></tr>
-<tr><td>62</td><td><strong>#191</strong></td><td><a href='https://letterboxd.com/film/sarpatta-parambarai/' target='_blank' rel='noopener'>Sarpatta Parambarai (2021)</a></td><td>Pa. Ranjith</td><td>Tamil</td><td>★ 4.06</td><td>23,642</td><td>India</td></tr>
-<tr><td>63</td><td><strong>#195</strong></td><td><a href='https://letterboxd.com/film/nuvvostanante-nenoddantana/' target='_blank' rel='noopener'>Nuvvostanante Nenoddantana (2005)</a></td><td>Prabhu Deva</td><td>—</td><td>★ 4.06</td><td>5,423</td><td>India</td></tr>
-<tr><td>64</td><td><strong>#201</strong></td><td><a href='https://letterboxd.com/film/om-shanti-om/' target='_blank' rel='noopener'>Om Shanti Om (2007)</a></td><td>Farah Khan</td><td>Hindi</td><td>★ 4.06</td><td>93,604</td><td>India</td></tr>
-<tr><td>65</td><td><strong>#202</strong></td><td><a href='https://letterboxd.com/film/gangs-of-wasseypur-part-1/' target='_blank' rel='noopener'>Gangs of Wasseypur – Part 1 (2012)</a></td><td>Anurag Kashyap</td><td>—</td><td>★ 4.05</td><td>46,715</td><td>India</td></tr>
-<tr><td>66</td><td><strong>#206</strong></td><td><a href='https://letterboxd.com/film/the-cloud-capped-star/' target='_blank' rel='noopener'>The Cloud-Capped Star (1960)</a></td><td>Ritwik Ghatak</td><td>—</td><td>★ 4.05</td><td>8,596</td><td>India</td></tr>
-<tr><td>67</td><td><strong>#207</strong></td><td><a href='https://letterboxd.com/film/the-music-room/' target='_blank' rel='noopener'>The Music Room (1958)</a></td><td>Satyajit Ray</td><td>—</td><td>★ 4.05</td><td>16,607</td><td>India</td></tr>
-<tr><td>68</td><td><strong>#210</strong></td><td><a href='https://letterboxd.com/film/mahanadhi/' target='_blank' rel='noopener'>Mahanadhi (1994)</a></td><td>Santhana Bharathi</td><td>—</td><td>★ 4.06</td><td>6,944</td><td>India</td></tr>
-<tr><td>69</td><td><strong>#213</strong></td><td><a href='https://letterboxd.com/film/maheshinte-prathikaaram/' target='_blank' rel='noopener'>Maheshinte Prathikaaram (2016)</a></td><td>Dileesh Pothan</td><td>—</td><td>★ 4.05</td><td>12,541</td><td>India</td></tr>
-<tr><td>70</td><td><strong>#214</strong></td><td><a href='https://letterboxd.com/film/dilwale-dulhania-le-jayenge/' target='_blank' rel='noopener'>Dilwale Dulhania Le Jayenge (1995)</a></td><td>Aditya Chopra</td><td>—</td><td>★ 4.05</td><td>64,110</td><td>India</td></tr>
-<tr><td>71</td><td><strong>#220</strong></td><td><a href='https://letterboxd.com/film/lost-ladies/' target='_blank' rel='noopener'>Lost Ladies (2023)</a></td><td>Kiran Rao</td><td>—</td><td>★ 4.05</td><td>85,447</td><td>India</td></tr>
-<tr><td>72</td><td><strong>#222</strong></td><td><a href='https://letterboxd.com/film/pelli-choopulu/' target='_blank' rel='noopener'>Pelli Choopulu (2016)</a></td><td>Tharun Bhascker</td><td>—</td><td>★ 4.05</td><td>10,936</td><td>India</td></tr>
-<tr><td>73</td><td><strong>#223</strong></td><td><a href='https://letterboxd.com/film/labour-of-love/' target='_blank' rel='noopener'>Labour of Love (2014)</a></td><td>Aditya Vikram Sengupta</td><td>—</td><td>★ 4.05</td><td>3,116</td><td>India</td></tr>
-<tr><td>74</td><td><strong>#228</strong></td><td><a href='https://letterboxd.com/film/michael-madana-kama-rajan/' target='_blank' rel='noopener'>Michael Madana Kama Rajan (1990)</a></td><td>Singeetam Srinivasa Rao</td><td>—</td><td>★ 4.04</td><td>6,752</td><td>India</td></tr>
-<tr><td>75</td><td><strong>#229</strong></td><td><a href='https://letterboxd.com/film/anantaram/' target='_blank' rel='noopener'>Anantaram (1987)</a></td><td>Adoor Gopalakrishnan</td><td>—</td><td>★ 4.04</td><td>5,410</td><td>India</td></tr>
-<tr><td>76</td><td><strong>#235</strong></td><td><a href='https://letterboxd.com/film/manjummel-boys/' target='_blank' rel='noopener'>Manjummel Boys (2024)</a></td><td>Chidambaram</td><td>Malayalam</td><td>★ 4.04</td><td>58,788</td><td>India</td></tr>
-<tr><td>77</td><td><strong>#236</strong></td><td><a href='https://letterboxd.com/film/sardar-udham/' target='_blank' rel='noopener'>Sardar Udham (2021)</a></td><td>Shoojit Sircar</td><td>Hindi</td><td>★ 4.03</td><td>18,545</td><td>India</td></tr>
-<tr><td>78</td><td><strong>#237</strong></td><td><a href='https://letterboxd.com/film/cid-moosa/' target='_blank' rel='noopener'>C.I.D. Moosa (2003)</a></td><td>Johny Antony</td><td>—</td><td>★ 4.04</td><td>5,308</td><td>India</td></tr>
-<tr><td>79</td><td><strong>#240</strong></td><td><a href='https://letterboxd.com/film/interview-1971/' target='_blank' rel='noopener'>Interview (1971)</a></td><td>Mrinal Sen</td><td>—</td><td>★ 4.03</td><td>3,124</td><td>India</td></tr>
-<tr><td>80</td><td><strong>#249</strong></td><td><a href='https://letterboxd.com/film/zindagi-na-milegi-dobara/' target='_blank' rel='noopener'>Zindagi Na Milegi Dobara (2011)</a></td><td>Zoya Akhtar</td><td>—</td><td>★ 4.02</td><td>84,059</td><td>India, Spain, UK</td></tr></tbody>
-      </table>
-    </div>
-
-    <h3 style="margin-top:28px">4.2 Verified Bonus — ALL 27 Brazilian Films in the Global South Top 250 (Dec 27, 2026)</h3>
-    <input id="q-br" class="search-input" placeholder="Search all 27 Brazilian films by title or director..." oninput="filterTable('q-br','tbl-br')"/>
-    <span class="muted" style="margin-left:10px">Showing <strong id="tbl-br-count">27</strong> of 27 films</span>
-    <div class="table-wrap">
-      <table id="tbl-br">
-        <thead><tr><th># BR</th><th>Top 250</th><th>Title (Year)</th><th>Director</th><th>Language</th><th>Rating</th><th>Ratings</th><th>Countries</th></tr></thead>
-        <tbody><tr><td>1</td><td><strong>#1</strong></td><td><a href='https://letterboxd.com/film/city-of-god/' target='_blank' rel='noopener'>City of God (2002)</a></td><td>Fernando Meirelles</td><td>—</td><td>★ 4.58</td><td>1,402,479</td><td>Brazil, France, Germany</td></tr>
-<tr><td>2</td><td><strong>#13</strong></td><td><a href='https://letterboxd.com/film/central-station/' target='_blank' rel='noopener'>Central Station (1998)</a></td><td>Walter Salles</td><td>—</td><td>★ 4.36</td><td>250,699</td><td>Brazil, France</td></tr>
-<tr><td>3</td><td><strong>#15</strong></td><td><a href='https://letterboxd.com/film/im-still-here-2024/' target='_blank' rel='noopener'>I&#x27;m Still Here (2024)</a></td><td>Walter Salles</td><td>—</td><td>★ 4.34</td><td>845,774</td><td>Brazil, France</td></tr>
-<tr><td>4</td><td><strong>#38</strong></td><td><a href='https://letterboxd.com/film/rio-northern-zone/' target='_blank' rel='noopener'>Rio, Northern Zone (1957)</a></td><td>Nelson Pereira dos Santos</td><td>—</td><td>★ 4.22</td><td>11,072</td><td>Brazil</td></tr>
-<tr><td>5</td><td><strong>#44</strong></td><td><a href='https://letterboxd.com/film/the-given-word/' target='_blank' rel='noopener'>The Given Word (1962)</a></td><td>Anselmo Duarte</td><td>—</td><td>★ 4.21</td><td>22,362</td><td>Brazil</td></tr>
-<tr><td>6</td><td><strong>#63</strong></td><td><a href='https://letterboxd.com/film/pixote/' target='_blank' rel='noopener'>Pixote (1980)</a></td><td>Héctor Babenco</td><td>—</td><td>★ 4.18</td><td>65,183</td><td>Brazil</td></tr>
-<tr><td>7</td><td><strong>#65</strong></td><td><a href='https://letterboxd.com/film/carandiru/' target='_blank' rel='noopener'>Carandiru (2003)</a></td><td>Héctor Babenco</td><td>—</td><td>★ 4.18</td><td>116,392</td><td>Brazil, Argentina</td></tr>
-<tr><td>8</td><td><strong>#67</strong></td><td><a href='https://letterboxd.com/film/a-dogs-will/' target='_blank' rel='noopener'>A Dog&#x27;s Will (2000)</a></td><td>Guel Arraes</td><td>Portuguese</td><td>★ 4.18</td><td>132,994</td><td>Brazil</td></tr>
-<tr><td>9</td><td><strong>#81</strong></td><td><a href='https://letterboxd.com/film/the-second-mother/' target='_blank' rel='noopener'>The Second Mother (2015)</a></td><td>Anna Muylaert</td><td>Portuguese</td><td>★ 4.16</td><td>161,098</td><td>Brazil</td></tr>
-<tr><td>10</td><td><strong>#89</strong></td><td><a href='https://letterboxd.com/film/they-dont-wear-black-tie/' target='_blank' rel='noopener'>They Don&#x27;t Wear Black Tie (1981)</a></td><td>Leon Hirszman</td><td>—</td><td>★ 4.15</td><td>21,727</td><td>Brazil</td></tr>
-<tr><td>11</td><td><strong>#143</strong></td><td><a href='https://letterboxd.com/film/manas/' target='_blank' rel='noopener'>Manas (2024)</a></td><td>Marianna Brennand</td><td>—</td><td>★ 4.10</td><td>24,510</td><td>Brazil, Portugal, France, Belgium</td></tr>
-<tr><td>12</td><td><strong>#144</strong></td><td><a href='https://letterboxd.com/film/invisible-life/' target='_blank' rel='noopener'>Invisible Life (2019)</a></td><td>Karim Aïnouz</td><td>Portuguese</td><td>★ 4.09</td><td>40,794</td><td>Brazil, Germany</td></tr>
-<tr><td>13</td><td><strong>#154</strong></td><td><a href='https://letterboxd.com/film/monicas-gang-in-an-adventure-in-time/' target='_blank' rel='noopener'>Monica&#x27;s Gang in an Adventure in Time (2007)</a></td><td>Mauricio de Sousa</td><td>—</td><td>★ 4.09</td><td>17,805</td><td>Brazil</td></tr>
-<tr><td>14</td><td><strong>#161</strong></td><td><a href='https://letterboxd.com/film/basic-sanitation-the-movie/' target='_blank' rel='noopener'>Basic Sanitation, the Movie (2007)</a></td><td>Jorge Furtado</td><td>—</td><td>★ 4.09</td><td>116,588</td><td>Brazil</td></tr>
-<tr><td>15</td><td><strong>#171</strong></td><td><a href='https://letterboxd.com/film/latin-blood-the-ballad-of-ney-matogrosso/' target='_blank' rel='noopener'>Latin Blood – The Ballad of Ney Matogrosso (2025)</a></td><td>Esmir Filho</td><td>—</td><td>★ 4.08</td><td>184,268</td><td>Brazil</td></tr>
-<tr><td>16</td><td><strong>#174</strong></td><td><a href='https://letterboxd.com/film/sao-paulo-incorporated/' target='_blank' rel='noopener'>São Paulo, Incorporated (1965)</a></td><td>Luiz Sérgio Person</td><td>—</td><td>★ 4.07</td><td>21,901</td><td>Brazil</td></tr>
-<tr><td>17</td><td><strong>#184</strong></td><td><a href='https://letterboxd.com/film/the-boy-and-the-wind/' target='_blank' rel='noopener'>The Boy and the Wind (1967)</a></td><td>Carlos Hugo Christensen</td><td>—</td><td>★ 4.07</td><td>3,454</td><td>Brazil</td></tr>
-<tr><td>18</td><td><strong>#200</strong></td><td><a href='https://letterboxd.com/film/elite-squad/' target='_blank' rel='noopener'>Elite Squad (2007)</a></td><td>José Padilha</td><td>—</td><td>★ 4.06</td><td>231,112</td><td>Brazil</td></tr>
-<tr><td>19</td><td><strong>#209</strong></td><td><a href='https://letterboxd.com/film/movie-dementia/' target='_blank' rel='noopener'>Movie Dementia (1986)</a></td><td>Carlos Reichenbach</td><td>—</td><td>★ 4.05</td><td>5,957</td><td>Brazil</td></tr>
-<tr><td>20</td><td><strong>#221</strong></td><td><a href='https://letterboxd.com/film/lisbela-and-the-prisoner/' target='_blank' rel='noopener'>Lisbela and the Prisoner (2003)</a></td><td>Guel Arraes</td><td>—</td><td>★ 4.05</td><td>39,646</td><td>Brazil</td></tr>
-<tr><td>21</td><td><strong>#224</strong></td><td><a href='https://letterboxd.com/film/to-the-left-of-the-father/' target='_blank' rel='noopener'>To the Left of the Father (2001)</a></td><td>Luiz Fernando Carvalho</td><td>—</td><td>★ 4.04</td><td>4,971</td><td>Brazil</td></tr>
-<tr><td>22</td><td><strong>#225</strong></td><td><a href='https://letterboxd.com/film/compasso-de-espera/' target='_blank' rel='noopener'>Compasso de Espera (1969)</a></td><td>Antunes Filho</td><td>Portuguese</td><td>★ 4.04</td><td>1,933</td><td>Brazil</td></tr>
-<tr><td>23</td><td><strong>#230</strong></td><td><a href='https://letterboxd.com/film/my-sweet-orange-tree-2012/' target='_blank' rel='noopener'>My Sweet Orange Tree (2012)</a></td><td>Marcos Bernstein</td><td>Portuguese</td><td>★ 4.04</td><td>22,454</td><td>Brazil</td></tr>
-<tr><td>24</td><td><strong>#232</strong></td><td><a href='https://letterboxd.com/film/brainstorm-2000/' target='_blank' rel='noopener'>Brainstorm (2000)</a></td><td>Laís Bodanzky</td><td>—</td><td>★ 4.04</td><td>65,810</td><td>Brazil</td></tr>
-<tr><td>25</td><td><strong>#241</strong></td><td><a href='https://letterboxd.com/film/foreign-land/' target='_blank' rel='noopener'>Foreign Land (1995)</a></td><td>Walter Salles, Daniela Thomas</td><td>—</td><td>★ 4.03</td><td>35,950</td><td>Brazil, Portugal</td></tr>
-<tr><td>26</td><td><strong>#242</strong></td><td><a href='https://letterboxd.com/film/estomago-a-gastronomic-story/' target='_blank' rel='noopener'>Estômago: A Gastronomic Story (2007)</a></td><td>Marcos Jorge</td><td>—</td><td>★ 4.02</td><td>111,549</td><td>Brazil, Italy</td></tr>
-<tr><td>27</td><td><strong>#244</strong></td><td><a href='https://letterboxd.com/film/the-man-who-copied/' target='_blank' rel='noopener'>The Man Who Copied (2003)</a></td><td>Jorge Furtado</td><td>—</td><td>★ 4.03</td><td>60,712</td><td>Brazil</td></tr></tbody>
-      </table>
-    </div>
-
-    <h3 style="margin-top:28px">4.3 Letterboxd All-Time Top 5,000 Popular — Brazil (24) & India (20) · Cloudflare Block Transparency</h3>
-    <div class="alert-box">
-      <strong>Methodological Integrity:</strong> <code>/films/popular/</code>, <code>/films/popular/country/brazil/</code>, and <code>/films/popular/country/india/</code> return <strong>HTTP 403 (Cloudflare)</strong>. We deliberately excluded <code>000_leo/list/letterboxds-top-5000-films/</code> because it ranks by <strong>Highest Rating</strong>, not Popularity. Under our ZERO-INVENTION rule, confirmed titles are live-verified below and remaining entries are explicitly flagged <strong>TO BE VERIFIED</strong> in an authenticated browser session.
+      <strong>December cumulative discrepancy (AlloCiné/CBO vs JP Box-Office):</strong> We confirm Priscila's flag. On Dec 28, 2026, neither the December <strong>89,209</strong> figure (attributed to AlloCiné/CBO) nor <strong>81,417</strong> (attributed to JP Box-Office) could be independently re-verified via open primary pages (full CBO weekly breakdowns require paid industry access and JP Box-Office returned no open indexed page). For bulletproof external pitches, this Business Plan adopts the verified floor of <strong>80,574 French admissions in 5 weeks (through Oct 28, 2026)</strong> plus producer <em>Les Valseurs</em>'s November milestone of <strong>"over 80,000 admissions"</strong>, flagging 81,417 / 89,209 explicitly as <strong>TO BE VERIFIED via direct CBO/CNC access</strong>.
     </div>
     <div class="grid-2">
       <div>
+        <h3>France — <em>Les Éléphants dans la brume</em> (2026)</h3>
         <table>
-          <thead><tr><th>#</th><th>Top 5k Popular</th><th>Brazil (24 = 0.48%)</th><th>Live Ratings (Dec 27)</th></tr></thead>
+          <thead><tr><th>Milestone</th><th>Verified Figure</th><th>Screens / Copies</th><th>Source & Checked Date</th></tr></thead>
           <tbody>
-            <tr><td>1</td><td><strong>#267</strong></td><td>City of God (2002) · F. Meirelles</td><td>1,402,486 (★ 4.58)</td></tr>
-            <tr><td>2</td><td><strong>#449</strong></td><td>I'm Still Here (2024) · W. Salles</td><td>845,767 (★ 4.34)</td></tr>
-            <tr><td>3</td><td><strong>#579</strong></td><td>The Secret Agent (2025) · K. Mendonça Filho</td><td>693,941 (★ 3.81)</td></tr>
-            <tr><td>4–24</td><td><span class="pill pill-red">TO VERIFY</span></td><td>Remaining 21 Brazilian films — blocked by Cloudflare 403 on <code>/films/popular/country/brazil/</code></td><td>—</td></tr>
+            <tr><td>Theatrical opening</td><td>Sep 23, 2026 (charity preview Sep 17 UGC Les Halles)</td><td>Arizona Distribution & Les Valseurs</td><td><a href="https://en.wikipedia.org/wiki/Elephants_in_the_Fog" target="_blank">Wikipedia EN</a> (Dec 28, 2026)</td></tr>
+            <tr><td>Opening day (Sep 23)</td><td><strong>6,828 admissions</strong> (4,393 previews)</td><td><strong>103 prints/screens</strong></td><td>Zickma / CBO (Dec 28, 2026)</td></tr>
+            <tr><td>Week 1 (Sep 23–29)</td><td><strong>28,390 admissions</strong> (~24,000 excl. previews)</td><td><strong>108 prints/screens</strong></td><td>Zickma · CinéDweller · <a href="https://en.wikipedia.org/wiki/Elephants_in_the_Fog" target="_blank">Wikipedia EN</a> (Dec 28, 2026)</td></tr>
+            <tr><td>5-week total (by Oct 28)</td><td><strong>80,574 admissions</strong></td><td>—</td><td><a href="https://en.wikipedia.org/wiki/Elephants_in_the_Fog" target="_blank">Wikipedia EN</a> (Dec 28, 2026)</td></tr>
+            <tr><td>Nov 2026 milestone</td><td><strong>Over 80,000 admissions</strong></td><td>—</td><td><a href="https://www.lesvalseurs.com/" target="_blank">Les Valseurs</a> (Dec 28, 2026)</td></tr>
+            <tr><td>Dec 2026 cumulative</td><td>81,417 (JPBO) / 89,209 (AlloCiné/CBO) — <span class="pill pill-red">TO VERIFY</span></td><td>—</td><td>Discrepancy pending direct CBO/CNC verification</td></tr>
           </tbody>
         </table>
       </div>
       <div>
+        <h3>Nepal — <em>Tinīharū</em> (तिनीहरू, 2026)</h3>
         <table>
-          <thead><tr><th>#</th><th>Top 5k Popular</th><th>India (20 = 0.40%)</th><th>Live Ratings (Dec 27)</th></tr></thead>
+          <thead><tr><th>Milestone</th><th>Verified Figure</th><th>Note</th><th>Source & Checked Date</th></tr></thead>
           <tbody>
-            <tr><td>1</td><td><strong>#1,164</strong></td><td>RRR (2022) · S. S. Rajamouli (sole Telugu title)</td><td>385,221 (★ 4.20)</td></tr>
-            <tr><td>2–20</td><td><span class="pill pill-red">TO VERIFY</span></td><td>Remaining 19 Indian films (dossier breakdown: 12 Hindi, 3 Bengali, 1 Tamil, 1 multilingual, 2 English, 0 Malayalam) — blocked by Cloudflare 403</td><td>—</td></tr>
+            <tr><td>Theatrical opening</td><td><strong>Sep 4, 2026</strong> (19 Bhadra 2083; preview Sep 2)</td><td>Distributor: The Tea Folks Films (19 days before France)</td><td><a href="https://en.wikipedia.org/wiki/Elephants_in_the_Fog" target="_blank">Wikipedia EN</a> (Dec 28, 2026)</td></tr>
+            <tr><td>Measured admissions (FDB Nepal)</td><td><strong>33,136 tickets sold</strong></td><td>Initial official Film Development Board of Nepal count</td><td>Nepal News / FDB Nepal (Dec 28, 2026)</td></tr>
+            <tr><td>Final domestic gross (6 wks)</td><td><strong>NPR 13,187,845</strong> (Rs. 1,31,87,845)</td><td>Note: "37–38k tickets" is derived from gross; published measured count is 33,136</td><td>The Film Nepal (Dec 28, 2026)</td></tr>
+            <tr><td>Letterboxd (Dec 27, 2026)</td><td><strong>3.88/5</strong> · 9,723 ratings · 3,452 reviews</td><td>Live verified <strong>#21</strong> on <em>Top 25 Underseen Films of 2026</em></td><td><a href="https://letterboxd.com/film/elephants-in-the-fog/" target="_blank">Letterboxd</a> · <a href="https://letterboxd.com/official/list/top-25-underseen-films-of-2026/" target="_blank">Underseen #21</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="lists" class="card">
+    <h2>4. Global South Top 250 — Divergence Explanation, Co-Production Rules & Full Film Lists</h2>
+    <div class="ok-box">
+      <strong>Why does the official list header state 77 Indian / 30 Brazilian films while our live audit counts 80 Indian / 27 Brazilian?</strong><br/>
+      1. <strong>Stale manual header:</strong> the curator summary atop <a href="https://letterboxd.com/official/list/top-250-global-south-films/" target="_blank">letterboxd.com/official/list/top-250-global-south-films/</a> is dated <em>"As of December 2, 2026"</em>. Subsequent updates added <strong>3 Indian 2026 releases</strong> (<em>Satluj</em> #54, <em>Baththa</em> #55, <em>Dorothy</em> #84) and the visible changelog logs the removal of 2 Brazilian titles (<em>The Guns</em> [1964], <em>Rio, 100 Degrees F°</em> [1955]) and 2 Indian titles (<em>Mughal-e-Azam</em>, <em>Bommarillu</em>) without updating the summary counts.<br/>
+      2. <strong>Official co-production rule (verbatim from page):</strong> requires 1,000+ ratings and <em>"a Global South country listed as one of their countries of production"</em>, weighed alongside director nationality, Global South setting, and native language.<br/>
+      3. <strong>Exact co-production breakdown in our live 250/250 audit (Dec 27–28, 2026):</strong><br/>
+      • <strong>India (80 films = 32.0%):</strong> <strong>76</strong> 100% Indian productions + <strong>4 co-productions</strong> by Indian directors (2 with India listed first: <em>Homebound</em> #160 [IN/US/FR] and <em>Zindagi Na Milegi Dobara</em> #249 [IN/ES/UK]; and 2 alphabetically secondary, both Hindi-language: <em>Masaan</em> #126 [FR/IN] and <em>The Lunchbox</em> #140 [FR/DE/IN/US]).<br/>
+      • <strong>Brazil (27 films = 10.8%):</strong> <strong>19</strong> 100% Brazilian productions + <strong>8 co-productions</strong> with Brazil listed first (<em>City of God</em> #1, <em>Central Station</em> #13, <em>I'm Still Here</em> #15, <em>Carandiru</em> #65, <em>Manas</em> #143, <em>Invisible Life</em> #144, <em>Foreign Land</em> #241, and <em>Estômago</em> #242).
+    </div>
+
+    <h3>4.1 Complete Nominal List — ALL 80 Indian Films in Global South Top 250 (Checked Dec 27–28, 2026)</h3>
+    <input id="q-in" class="search-input" placeholder="Filter all 80 Indian films by title, year, director, country, or language..." oninput="filterTable('q-in','tbl-in')"/>
+    <span class="muted" style="margin-left:10px">Showing <strong id="tbl-in-count">80</strong> of 80 films</span>
+    <div class="table-wrap">
+      <table id="tbl-in">
+        <thead><tr><th># IN</th><th>Rank</th><th>Title</th><th>Year</th><th>Country(ies)</th><th>Director</th><th>Language</th><th>Rating</th><th>Ratings</th><th>Link</th></tr></thead>
+        <tbody><tr><td>1</td><td><strong>#10</strong></td><td><a href='https://letterboxd.com/film/apur-sansar/' target='_blank' rel='noopener'>Apur Sansar</a></td><td>1959</td><td>India</td><td>Satyajit Ray</td><td>Bengali, Bangla</td><td>★ 4.38</td><td>37,257</td><td><a href='https://letterboxd.com/film/apur-sansar/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>2</td><td><strong>#17</strong></td><td><a href='https://letterboxd.com/film/pather-panchali/' target='_blank' rel='noopener'>Pather Panchali</a></td><td>1955</td><td>India</td><td>Satyajit Ray</td><td>—</td><td>★ 4.32</td><td>80,256</td><td><a href='https://letterboxd.com/film/pather-panchali/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>3</td><td><strong>#19</strong></td><td><a href='https://letterboxd.com/film/kadaisi-vivasayi/' target='_blank' rel='noopener'>Kadaisi Vivasayi</a></td><td>2021</td><td>India</td><td>M. Manikandan</td><td>—</td><td>★ 4.29</td><td>15,204</td><td><a href='https://letterboxd.com/film/kadaisi-vivasayi/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>4</td><td><strong>#20</strong></td><td><a href='https://letterboxd.com/film/nayakan/' target='_blank' rel='noopener'>Nayakan</a></td><td>1987</td><td>India</td><td>Mani Ratnam</td><td>Tamil</td><td>★ 4.27</td><td>25,505</td><td><a href='https://letterboxd.com/film/nayakan/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>5</td><td><strong>#22</strong></td><td><a href='https://letterboxd.com/film/anbe-sivam/' target='_blank' rel='noopener'>Anbe Sivam</a></td><td>2003</td><td>India</td><td>Sundar C</td><td>—</td><td>★ 4.26</td><td>19,445</td><td><a href='https://letterboxd.com/film/anbe-sivam/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>6</td><td><strong>#23</strong></td><td><a href='https://letterboxd.com/film/aparajito/' target='_blank' rel='noopener'>Aparajito</a></td><td>1956</td><td>India</td><td>Satyajit Ray</td><td>Bengali, Bangla</td><td>★ 4.26</td><td>37,596</td><td><a href='https://letterboxd.com/film/aparajito/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>7</td><td><strong>#25</strong></td><td><a href='https://letterboxd.com/film/meiyazhagan/' target='_blank' rel='noopener'>Meiyazhagan</a></td><td>2024</td><td>India</td><td>C. Prem Kumar</td><td>—</td><td>★ 4.26</td><td>66,254</td><td><a href='https://letterboxd.com/film/meiyazhagan/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>8</td><td><strong>#26</strong></td><td><a href='https://letterboxd.com/film/the-big-city/' target='_blank' rel='noopener'>The Big City</a></td><td>1963</td><td>India</td><td>Satyajit Ray</td><td>Bengali, Bangla</td><td>★ 4.25</td><td>16,345</td><td><a href='https://letterboxd.com/film/the-big-city/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>9</td><td><strong>#31</strong></td><td><a href='https://letterboxd.com/film/vada-chennai/' target='_blank' rel='noopener'>Vada Chennai</a></td><td>2018</td><td>India</td><td>Vetrimaaran</td><td>—</td><td>★ 4.24</td><td>35,135</td><td><a href='https://letterboxd.com/film/vada-chennai/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>10</td><td><strong>#35</strong></td><td><a href='https://letterboxd.com/film/virumaandi/' target='_blank' rel='noopener'>Virumaandi</a></td><td>2004</td><td>India</td><td>Kamal Haasan</td><td>—</td><td>★ 4.24</td><td>14,053</td><td><a href='https://letterboxd.com/film/virumaandi/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>11</td><td><strong>#46</strong></td><td><a href='https://letterboxd.com/film/thalapathi/' target='_blank' rel='noopener'>Thalapathi</a></td><td>1991</td><td>India</td><td>Mani Ratnam</td><td>—</td><td>★ 4.21</td><td>20,250</td><td><a href='https://letterboxd.com/film/thalapathi/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>12</td><td><strong>#47</strong></td><td><a href='https://letterboxd.com/film/pariyerum-perumal/' target='_blank' rel='noopener'>Pariyerum Perumal</a></td><td>2018</td><td>India</td><td>Mari Selvaraj</td><td>—</td><td>★ 4.22</td><td>15,351</td><td><a href='https://letterboxd.com/film/pariyerum-perumal/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>13</td><td><strong>#48</strong></td><td><a href='https://letterboxd.com/film/kumbalangi-nights/' target='_blank' rel='noopener'>Kumbalangi Nights</a></td><td>2019</td><td>India</td><td>Madhu C. Narayanan</td><td>Malayalam</td><td>★ 4.21</td><td>37,641</td><td><a href='https://letterboxd.com/film/kumbalangi-nights/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>14</td><td><strong>#49</strong></td><td><a href='https://letterboxd.com/film/kireedam-1989/' target='_blank' rel='noopener'>Kireedam</a></td><td>1989</td><td>India</td><td>Sibi Malayil</td><td>—</td><td>★ 4.23</td><td>6,948</td><td><a href='https://letterboxd.com/film/kireedam-1989/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>15</td><td><strong>#51</strong></td><td><a href='https://letterboxd.com/film/rrr/' target='_blank' rel='noopener'>RRR</a></td><td>2022</td><td>India</td><td>S. S. Rajamouli</td><td>Telugu</td><td>★ 4.20</td><td>385,221</td><td><a href='https://letterboxd.com/film/rrr/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>16</td><td><strong>#53</strong></td><td><a href='https://letterboxd.com/film/gangs-of-wasseypur-part-2/' target='_blank' rel='noopener'>Gangs of Wasseypur – Part 2</a></td><td>2012</td><td>India</td><td>Anurag Kashyap</td><td>—</td><td>★ 4.20</td><td>37,754</td><td><a href='https://letterboxd.com/film/gangs-of-wasseypur-part-2/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>17</td><td><strong>#54</strong></td><td><a href='https://letterboxd.com/film/satluj-2026/' target='_blank' rel='noopener'>Satluj</a></td><td>2026</td><td>India</td><td>Honey Trehan</td><td>Hindi</td><td>★ 4.20</td><td>9,795</td><td><a href='https://letterboxd.com/film/satluj-2026/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>18</td><td><strong>#55</strong></td><td><a href='https://letterboxd.com/film/baththa/' target='_blank' rel='noopener'>Baththa</a></td><td>2026</td><td>India</td><td>Balaji Tharaneetharan</td><td>—</td><td>★ 4.19</td><td>73,007</td><td><a href='https://letterboxd.com/film/baththa/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>19</td><td><strong>#61</strong></td><td><a href='https://letterboxd.com/film/pyaasa/' target='_blank' rel='noopener'>Pyaasa</a></td><td>1957</td><td>India</td><td>Guru Dutt</td><td>—</td><td>★ 4.19</td><td>16,553</td><td><a href='https://letterboxd.com/film/pyaasa/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>20</td><td><strong>#62</strong></td><td><a href='https://letterboxd.com/film/3-idiots/' target='_blank' rel='noopener'>3 Idiots</a></td><td>2009</td><td>India</td><td>Rajkumar Hirani</td><td>Hindi</td><td>★ 4.19</td><td>264,601</td><td><a href='https://letterboxd.com/film/3-idiots/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>21</td><td><strong>#64</strong></td><td><a href='https://letterboxd.com/film/c-o-kancharapalem/' target='_blank' rel='noopener'>C/o Kancharapalem</a></td><td>2018</td><td>India</td><td>Venkatesh Maha</td><td>—</td><td>★ 4.19</td><td>7,944</td><td><a href='https://letterboxd.com/film/c-o-kancharapalem/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>22</td><td><strong>#71</strong></td><td><a href='https://letterboxd.com/film/charulata/' target='_blank' rel='noopener'>Charulata</a></td><td>1964</td><td>India</td><td>Satyajit Ray</td><td>Bengali, Bangla</td><td>★ 4.17</td><td>20,883</td><td><a href='https://letterboxd.com/film/charulata/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>23</td><td><strong>#75</strong></td><td><a href='https://letterboxd.com/film/mayabazar-1957/' target='_blank' rel='noopener'>Mayabazar</a></td><td>1957</td><td>India</td><td>Kadiri Venkata Reddy</td><td>Telugu</td><td>★ 4.19</td><td>4,511</td><td><a href='https://letterboxd.com/film/mayabazar-1957/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>24</td><td><strong>#76</strong></td><td><a href='https://letterboxd.com/film/iddaru/' target='_blank' rel='noopener'>Iruvar</a></td><td>1997</td><td>India</td><td>Mani Ratnam</td><td>—</td><td>★ 4.17</td><td>12,682</td><td><a href='https://letterboxd.com/film/iddaru/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>25</td><td><strong>#83</strong></td><td><a href='https://letterboxd.com/film/12th-fail/' target='_blank' rel='noopener'>12th Fail</a></td><td>2023</td><td>India</td><td>Vidhu Vinod Chopra</td><td>Hindi</td><td>★ 4.16</td><td>83,360</td><td><a href='https://letterboxd.com/film/12th-fail/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>26</td><td><strong>#84</strong></td><td><a href='https://letterboxd.com/film/dorothy-2026/' target='_blank' rel='noopener'>Dorothy</a></td><td>2026</td><td>India</td><td>Karthik Subbaraj</td><td>—</td><td>★ 4.16</td><td>65,938</td><td><a href='https://letterboxd.com/film/dorothy-2026/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>27</td><td><strong>#90</strong></td><td><a href='https://letterboxd.com/film/the-hero-1966/' target='_blank' rel='noopener'>The Hero</a></td><td>1966</td><td>India</td><td>Satyajit Ray</td><td>Bengali, Bangla</td><td>★ 4.15</td><td>14,636</td><td><a href='https://letterboxd.com/film/the-hero-1966/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>28</td><td><strong>#103</strong></td><td><a href='https://letterboxd.com/film/jersey/' target='_blank' rel='noopener'>Jersey</a></td><td>2019</td><td>India</td><td>Gowtam Tinnanuri</td><td>—</td><td>★ 4.14</td><td>27,374</td><td><a href='https://letterboxd.com/film/jersey/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>29</td><td><strong>#104</strong></td><td><a href='https://letterboxd.com/film/udaan/' target='_blank' rel='noopener'>Udaan</a></td><td>2010</td><td>India</td><td>Vikramaditya Motwane</td><td>—</td><td>★ 4.13</td><td>25,744</td><td><a href='https://letterboxd.com/film/udaan/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>30</td><td><strong>#106</strong></td><td><a href='https://letterboxd.com/film/aaranya-kaandam/' target='_blank' rel='noopener'>Aaranya Kaandam</a></td><td>2011</td><td>India</td><td>Thiagarajan Kumararaja</td><td>—</td><td>★ 4.14</td><td>10,137</td><td><a href='https://letterboxd.com/film/aaranya-kaandam/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>31</td><td><strong>#111</strong></td><td><a href='https://letterboxd.com/film/the-kingdom-of-diamonds/' target='_blank' rel='noopener'>The Kingdom of Diamonds</a></td><td>1980</td><td>India</td><td>Satyajit Ray</td><td>—</td><td>★ 4.13</td><td>3,200</td><td><a href='https://letterboxd.com/film/the-kingdom-of-diamonds/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>32</td><td><strong>#114</strong></td><td><a href='https://letterboxd.com/film/hey-ram/' target='_blank' rel='noopener'>Hey Ram</a></td><td>2000</td><td>India</td><td>Kamal Haasan</td><td>Tamil</td><td>★ 4.12</td><td>13,154</td><td><a href='https://letterboxd.com/film/hey-ram/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>33</td><td><strong>#115</strong></td><td><a href='https://letterboxd.com/film/panchatanthiram/' target='_blank' rel='noopener'>Panchatanthiram</a></td><td>2002</td><td>India</td><td>K. S. Ravikumar</td><td>—</td><td>★ 4.12</td><td>11,052</td><td><a href='https://letterboxd.com/film/panchatanthiram/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>34</td><td><strong>#116</strong></td><td><a href='https://letterboxd.com/film/kannathil-muthamittal/' target='_blank' rel='noopener'>Kannathil Muthamittal</a></td><td>2002</td><td>India</td><td>Mani Ratnam</td><td>Tamil</td><td>★ 4.12</td><td>11,060</td><td><a href='https://letterboxd.com/film/kannathil-muthamittal/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>35</td><td><strong>#117</strong></td><td><a href='https://letterboxd.com/film/goopy-gyne-bagha-byne/' target='_blank' rel='noopener'>Goopy Gyne Bagha Byne</a></td><td>1969</td><td>India</td><td>Satyajit Ray</td><td>—</td><td>★ 4.12</td><td>3,438</td><td><a href='https://letterboxd.com/film/goopy-gyne-bagha-byne/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>36</td><td><strong>#118</strong></td><td><a href='https://letterboxd.com/film/pudhupettai/' target='_blank' rel='noopener'>Pudhupettai</a></td><td>2006</td><td>India</td><td>Selvaraghavan</td><td>—</td><td>★ 4.12</td><td>11,620</td><td><a href='https://letterboxd.com/film/pudhupettai/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>37</td><td><strong>#120</strong></td><td><a href='https://letterboxd.com/film/visaranai/' target='_blank' rel='noopener'>Visaranai</a></td><td>2015</td><td>India</td><td>Vetrimaaran</td><td>Tamil</td><td>★ 4.12</td><td>13,115</td><td><a href='https://letterboxd.com/film/visaranai/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>38</td><td><strong>#121</strong></td><td><a href='https://letterboxd.com/film/aattam/' target='_blank' rel='noopener'>Aattam</a></td><td>2023</td><td>India</td><td>Anand Ekarshi</td><td>—</td><td>★ 4.11</td><td>17,859</td><td><a href='https://letterboxd.com/film/aattam/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>39</td><td><strong>#124</strong></td><td><a href='https://letterboxd.com/film/drishyam/' target='_blank' rel='noopener'>Drishyam</a></td><td>2013</td><td>India</td><td>Jeethu Joseph</td><td>—</td><td>★ 4.11</td><td>20,651</td><td><a href='https://letterboxd.com/film/drishyam/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>40</td><td><strong>#126</strong></td><td><a href='https://letterboxd.com/film/masaan/' target='_blank' rel='noopener'>Masaan</a></td><td>2015</td><td>France, India <span class='pill' style='font-size:10px;padding:1px 6px'>coprod.</span></td><td>Neeraj Ghaywan</td><td>—</td><td>★ 4.11</td><td>35,957</td><td><a href='https://letterboxd.com/film/masaan/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>41</td><td><strong>#129</strong></td><td><a href='https://letterboxd.com/film/like-stars-on-earth/' target='_blank' rel='noopener'>Like Stars on Earth</a></td><td>2007</td><td>India</td><td>Aamir Khan</td><td>—</td><td>★ 4.11</td><td>141,211</td><td><a href='https://letterboxd.com/film/like-stars-on-earth/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>42</td><td><strong>#132</strong></td><td><a href='https://letterboxd.com/film/nadodikkattu/' target='_blank' rel='noopener'>Nadodikkattu</a></td><td>1987</td><td>India</td><td>Sathyan Anthikad</td><td>—</td><td>★ 4.12</td><td>6,204</td><td><a href='https://letterboxd.com/film/nadodikkattu/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>43</td><td><strong>#133</strong></td><td><a href='https://letterboxd.com/film/premam/' target='_blank' rel='noopener'>Premam</a></td><td>2015</td><td>India</td><td>Alphonse Puthren</td><td>Malayalam</td><td>★ 4.10</td><td>30,250</td><td><a href='https://letterboxd.com/film/premam/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>44</td><td><strong>#134</strong></td><td><a href='https://letterboxd.com/film/eemayau/' target='_blank' rel='noopener'>Ee.Ma.Yau.</a></td><td>2018</td><td>India</td><td>Lijo Jose Pellissery</td><td>—</td><td>★ 4.10</td><td>7,280</td><td><a href='https://letterboxd.com/film/eemayau/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>45</td><td><strong>#137</strong></td><td><a href='https://letterboxd.com/film/devi/' target='_blank' rel='noopener'>Devi</a></td><td>1960</td><td>India</td><td>Satyajit Ray</td><td>—</td><td>★ 4.10</td><td>18,803</td><td><a href='https://letterboxd.com/film/devi/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>46</td><td><strong>#140</strong></td><td><a href='https://letterboxd.com/film/the-lunchbox/' target='_blank' rel='noopener'>The Lunchbox</a></td><td>2013</td><td>France, Germany, India, USA <span class='pill' style='font-size:10px;padding:1px 6px'>coprod.</span></td><td>Ritesh Batra</td><td>Hindi</td><td>★ 4.10</td><td>101,472</td><td><a href='https://letterboxd.com/film/the-lunchbox/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>47</td><td><strong>#146</strong></td><td><a href='https://letterboxd.com/film/peranbu/' target='_blank' rel='noopener'>Peranbu</a></td><td>2018</td><td>India</td><td>Ram</td><td>—</td><td>★ 4.10</td><td>8,940</td><td><a href='https://letterboxd.com/film/peranbu/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>48</td><td><strong>#147</strong></td><td><a href='https://letterboxd.com/film/ship-of-theseus/' target='_blank' rel='noopener'>Ship of Theseus</a></td><td>2012</td><td>India</td><td>Anand Gandhi</td><td>Hindi</td><td>★ 4.10</td><td>8,247</td><td><a href='https://letterboxd.com/film/ship-of-theseus/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>49</td><td><strong>#153</strong></td><td><a href='https://letterboxd.com/film/vaaranam-aayiram/' target='_blank' rel='noopener'>Vaaranam Aayiram</a></td><td>2008</td><td>India</td><td>Gautham Vasudev Menon</td><td>—</td><td>★ 4.09</td><td>19,741</td><td><a href='https://letterboxd.com/film/vaaranam-aayiram/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>50</td><td><strong>#158</strong></td><td><a href='https://letterboxd.com/film/jigarthanda/' target='_blank' rel='noopener'>Jigarthanda</a></td><td>2014</td><td>India</td><td>Karthik Subbaraj</td><td>—</td><td>★ 4.09</td><td>17,244</td><td><a href='https://letterboxd.com/film/jigarthanda/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>51</td><td><strong>#160</strong></td><td><a href='https://letterboxd.com/film/homebound-2025/' target='_blank' rel='noopener'>Homebound</a></td><td>2025</td><td>India, USA, France <span class='pill' style='font-size:10px;padding:1px 6px'>coprod.</span></td><td>Neeraj Ghaywan</td><td>Hindi</td><td>★ 4.09</td><td>54,774</td><td><a href='https://letterboxd.com/film/homebound-2025/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>52</td><td><strong>#162</strong></td><td><a href='https://letterboxd.com/film/ee-nagaraniki-emaindi/' target='_blank' rel='noopener'>Ee Nagaraniki Emaindi?</a></td><td>2018</td><td>India</td><td>Tharun Bhascker</td><td>—</td><td>★ 4.09</td><td>14,427</td><td><a href='https://letterboxd.com/film/ee-nagaraniki-emaindi/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>53</td><td><strong>#166</strong></td><td><a href='https://letterboxd.com/film/super-deluxe/' target='_blank' rel='noopener'>Super Deluxe</a></td><td>2019</td><td>India</td><td>Thiagarajan Kumararaja</td><td>Tamil</td><td>★ 4.08</td><td>31,260</td><td><a href='https://letterboxd.com/film/super-deluxe/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>54</td><td><strong>#167</strong></td><td><a href='https://letterboxd.com/film/nuvvu-naaku-nachav/' target='_blank' rel='noopener'>Nuvvu Naaku Nachav</a></td><td>2001</td><td>India</td><td>K. Vijaya Bhaskar</td><td>—</td><td>★ 4.10</td><td>5,932</td><td><a href='https://letterboxd.com/film/nuvvu-naaku-nachav/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>55</td><td><strong>#168</strong></td><td><a href='https://letterboxd.com/film/the-adversary/' target='_blank' rel='noopener'>The Adversary</a></td><td>1970</td><td>India</td><td>Satyajit Ray</td><td>—</td><td>★ 4.07</td><td>3,627</td><td><a href='https://letterboxd.com/film/the-adversary/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>56</td><td><strong>#176</strong></td><td><a href='https://letterboxd.com/film/haider/' target='_blank' rel='noopener'>Haider</a></td><td>2014</td><td>India</td><td>Vishal Bhardwaj</td><td>—</td><td>★ 4.07</td><td>31,429</td><td><a href='https://letterboxd.com/film/haider/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>57</td><td><strong>#182</strong></td><td><a href='https://letterboxd.com/film/satya/' target='_blank' rel='noopener'>Satya</a></td><td>1998</td><td>India</td><td>Ram Gopal Varma</td><td>Hindi</td><td>★ 4.07</td><td>12,037</td><td><a href='https://letterboxd.com/film/satya/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>58</td><td><strong>#185</strong></td><td><a href='https://letterboxd.com/film/bangalore-days/' target='_blank' rel='noopener'>Bangalore Days</a></td><td>2014</td><td>India</td><td>Anjali Menon</td><td>Malayalam</td><td>★ 4.07</td><td>32,055</td><td><a href='https://letterboxd.com/film/bangalore-days/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>59</td><td><strong>#187</strong></td><td><a href='https://letterboxd.com/film/manichitrathazhu/' target='_blank' rel='noopener'>Manichitrathazhu</a></td><td>1993</td><td>India</td><td>Fazil</td><td>Malayalam</td><td>★ 4.07</td><td>14,588</td><td><a href='https://letterboxd.com/film/manichitrathazhu/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>60</td><td><strong>#188</strong></td><td><a href='https://letterboxd.com/film/velaiyilla-pattathari/' target='_blank' rel='noopener'>Velaiyilla Pattathari</a></td><td>2014</td><td>India</td><td>R. Velraj</td><td>—</td><td>★ 4.07</td><td>17,120</td><td><a href='https://letterboxd.com/film/velaiyilla-pattathari/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>61</td><td><strong>#189</strong></td><td><a href='https://letterboxd.com/film/athadu/' target='_blank' rel='noopener'>Athadu</a></td><td>2005</td><td>India</td><td>Trivikram Srinivas</td><td>—</td><td>★ 4.07</td><td>14,934</td><td><a href='https://letterboxd.com/film/athadu/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>62</td><td><strong>#191</strong></td><td><a href='https://letterboxd.com/film/sarpatta-parambarai/' target='_blank' rel='noopener'>Sarpatta Parambarai</a></td><td>2021</td><td>India</td><td>Pa. Ranjith</td><td>Tamil</td><td>★ 4.06</td><td>23,642</td><td><a href='https://letterboxd.com/film/sarpatta-parambarai/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>63</td><td><strong>#195</strong></td><td><a href='https://letterboxd.com/film/nuvvostanante-nenoddantana/' target='_blank' rel='noopener'>Nuvvostanante Nenoddantana</a></td><td>2005</td><td>India</td><td>Prabhu Deva</td><td>—</td><td>★ 4.06</td><td>5,423</td><td><a href='https://letterboxd.com/film/nuvvostanante-nenoddantana/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>64</td><td><strong>#201</strong></td><td><a href='https://letterboxd.com/film/om-shanti-om/' target='_blank' rel='noopener'>Om Shanti Om</a></td><td>2007</td><td>India</td><td>Farah Khan</td><td>Hindi</td><td>★ 4.06</td><td>93,604</td><td><a href='https://letterboxd.com/film/om-shanti-om/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>65</td><td><strong>#202</strong></td><td><a href='https://letterboxd.com/film/gangs-of-wasseypur-part-1/' target='_blank' rel='noopener'>Gangs of Wasseypur – Part 1</a></td><td>2012</td><td>India</td><td>Anurag Kashyap</td><td>—</td><td>★ 4.05</td><td>46,715</td><td><a href='https://letterboxd.com/film/gangs-of-wasseypur-part-1/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>66</td><td><strong>#206</strong></td><td><a href='https://letterboxd.com/film/the-cloud-capped-star/' target='_blank' rel='noopener'>The Cloud-Capped Star</a></td><td>1960</td><td>India</td><td>Ritwik Ghatak</td><td>—</td><td>★ 4.05</td><td>8,596</td><td><a href='https://letterboxd.com/film/the-cloud-capped-star/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>67</td><td><strong>#207</strong></td><td><a href='https://letterboxd.com/film/the-music-room/' target='_blank' rel='noopener'>The Music Room</a></td><td>1958</td><td>India</td><td>Satyajit Ray</td><td>—</td><td>★ 4.05</td><td>16,607</td><td><a href='https://letterboxd.com/film/the-music-room/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>68</td><td><strong>#210</strong></td><td><a href='https://letterboxd.com/film/mahanadhi/' target='_blank' rel='noopener'>Mahanadhi</a></td><td>1994</td><td>India</td><td>Santhana Bharathi</td><td>—</td><td>★ 4.06</td><td>6,944</td><td><a href='https://letterboxd.com/film/mahanadhi/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>69</td><td><strong>#213</strong></td><td><a href='https://letterboxd.com/film/maheshinte-prathikaaram/' target='_blank' rel='noopener'>Maheshinte Prathikaaram</a></td><td>2016</td><td>India</td><td>Dileesh Pothan</td><td>—</td><td>★ 4.05</td><td>12,541</td><td><a href='https://letterboxd.com/film/maheshinte-prathikaaram/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>70</td><td><strong>#214</strong></td><td><a href='https://letterboxd.com/film/dilwale-dulhania-le-jayenge/' target='_blank' rel='noopener'>Dilwale Dulhania Le Jayenge</a></td><td>1995</td><td>India</td><td>Aditya Chopra</td><td>—</td><td>★ 4.05</td><td>64,110</td><td><a href='https://letterboxd.com/film/dilwale-dulhania-le-jayenge/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>71</td><td><strong>#220</strong></td><td><a href='https://letterboxd.com/film/lost-ladies/' target='_blank' rel='noopener'>Lost Ladies</a></td><td>2023</td><td>India</td><td>Kiran Rao</td><td>—</td><td>★ 4.05</td><td>85,447</td><td><a href='https://letterboxd.com/film/lost-ladies/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>72</td><td><strong>#222</strong></td><td><a href='https://letterboxd.com/film/pelli-choopulu/' target='_blank' rel='noopener'>Pelli Choopulu</a></td><td>2016</td><td>India</td><td>Tharun Bhascker</td><td>—</td><td>★ 4.05</td><td>10,936</td><td><a href='https://letterboxd.com/film/pelli-choopulu/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>73</td><td><strong>#223</strong></td><td><a href='https://letterboxd.com/film/labour-of-love/' target='_blank' rel='noopener'>Labour of Love</a></td><td>2014</td><td>India</td><td>Aditya Vikram Sengupta</td><td>—</td><td>★ 4.05</td><td>3,116</td><td><a href='https://letterboxd.com/film/labour-of-love/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>74</td><td><strong>#228</strong></td><td><a href='https://letterboxd.com/film/michael-madana-kama-rajan/' target='_blank' rel='noopener'>Michael Madana Kama Rajan</a></td><td>1990</td><td>India</td><td>Singeetam Srinivasa Rao</td><td>—</td><td>★ 4.04</td><td>6,752</td><td><a href='https://letterboxd.com/film/michael-madana-kama-rajan/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>75</td><td><strong>#229</strong></td><td><a href='https://letterboxd.com/film/anantaram/' target='_blank' rel='noopener'>Anantaram</a></td><td>1987</td><td>India</td><td>Adoor Gopalakrishnan</td><td>—</td><td>★ 4.04</td><td>5,410</td><td><a href='https://letterboxd.com/film/anantaram/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>76</td><td><strong>#235</strong></td><td><a href='https://letterboxd.com/film/manjummel-boys/' target='_blank' rel='noopener'>Manjummel Boys</a></td><td>2024</td><td>India</td><td>Chidambaram</td><td>Malayalam</td><td>★ 4.04</td><td>58,788</td><td><a href='https://letterboxd.com/film/manjummel-boys/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>77</td><td><strong>#236</strong></td><td><a href='https://letterboxd.com/film/sardar-udham/' target='_blank' rel='noopener'>Sardar Udham</a></td><td>2021</td><td>India</td><td>Shoojit Sircar</td><td>Hindi</td><td>★ 4.03</td><td>18,545</td><td><a href='https://letterboxd.com/film/sardar-udham/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>78</td><td><strong>#237</strong></td><td><a href='https://letterboxd.com/film/cid-moosa/' target='_blank' rel='noopener'>C.I.D. Moosa</a></td><td>2003</td><td>India</td><td>Johny Antony</td><td>—</td><td>★ 4.04</td><td>5,308</td><td><a href='https://letterboxd.com/film/cid-moosa/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>79</td><td><strong>#240</strong></td><td><a href='https://letterboxd.com/film/interview-1971/' target='_blank' rel='noopener'>Interview</a></td><td>1971</td><td>India</td><td>Mrinal Sen</td><td>—</td><td>★ 4.03</td><td>3,124</td><td><a href='https://letterboxd.com/film/interview-1971/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>80</td><td><strong>#249</strong></td><td><a href='https://letterboxd.com/film/zindagi-na-milegi-dobara/' target='_blank' rel='noopener'>Zindagi Na Milegi Dobara</a></td><td>2011</td><td>India, Spain, UK <span class='pill' style='font-size:10px;padding:1px 6px'>coprod.</span></td><td>Zoya Akhtar</td><td>—</td><td>★ 4.02</td><td>84,059</td><td><a href='https://letterboxd.com/film/zindagi-na-milegi-dobara/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr></tbody>
+      </table>
+    </div>
+
+    <h3 style="margin-top:26px">4.2 Complete Nominal List — ALL 27 Brazilian Films in Global South Top 250 (Checked Dec 27–28, 2026)</h3>
+    <input id="q-br" class="search-input" placeholder="Filter all 27 Brazilian films by title, year, director, or country..." oninput="filterTable('q-br','tbl-br')"/>
+    <span class="muted" style="margin-left:10px">Showing <strong id="tbl-br-count">27</strong> of 27 films</span>
+    <div class="table-wrap">
+      <table id="tbl-br">
+        <thead><tr><th># BR</th><th>Rank</th><th>Title</th><th>Year</th><th>Country(ies)</th><th>Director</th><th>Language</th><th>Rating</th><th>Ratings</th><th>Link</th></tr></thead>
+        <tbody><tr><td>1</td><td><strong>#1</strong></td><td><a href='https://letterboxd.com/film/city-of-god/' target='_blank' rel='noopener'>City of God</a></td><td>2002</td><td>Brazil, France, Germany <span class='pill' style='font-size:10px;padding:1px 6px'>coprod.</span></td><td>Fernando Meirelles</td><td>—</td><td>★ 4.58</td><td>1,402,479</td><td><a href='https://letterboxd.com/film/city-of-god/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>2</td><td><strong>#13</strong></td><td><a href='https://letterboxd.com/film/central-station/' target='_blank' rel='noopener'>Central Station</a></td><td>1998</td><td>Brazil, France <span class='pill' style='font-size:10px;padding:1px 6px'>coprod.</span></td><td>Walter Salles</td><td>—</td><td>★ 4.36</td><td>250,699</td><td><a href='https://letterboxd.com/film/central-station/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>3</td><td><strong>#15</strong></td><td><a href='https://letterboxd.com/film/im-still-here-2024/' target='_blank' rel='noopener'>I&#x27;m Still Here</a></td><td>2024</td><td>Brazil, France <span class='pill' style='font-size:10px;padding:1px 6px'>coprod.</span></td><td>Walter Salles</td><td>—</td><td>★ 4.34</td><td>845,774</td><td><a href='https://letterboxd.com/film/im-still-here-2024/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>4</td><td><strong>#38</strong></td><td><a href='https://letterboxd.com/film/rio-northern-zone/' target='_blank' rel='noopener'>Rio, Northern Zone</a></td><td>1957</td><td>Brazil</td><td>Nelson Pereira dos Santos</td><td>—</td><td>★ 4.22</td><td>11,072</td><td><a href='https://letterboxd.com/film/rio-northern-zone/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>5</td><td><strong>#44</strong></td><td><a href='https://letterboxd.com/film/the-given-word/' target='_blank' rel='noopener'>The Given Word</a></td><td>1962</td><td>Brazil</td><td>Anselmo Duarte</td><td>—</td><td>★ 4.21</td><td>22,362</td><td><a href='https://letterboxd.com/film/the-given-word/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>6</td><td><strong>#63</strong></td><td><a href='https://letterboxd.com/film/pixote/' target='_blank' rel='noopener'>Pixote</a></td><td>1980</td><td>Brazil</td><td>Héctor Babenco</td><td>—</td><td>★ 4.18</td><td>65,183</td><td><a href='https://letterboxd.com/film/pixote/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>7</td><td><strong>#65</strong></td><td><a href='https://letterboxd.com/film/carandiru/' target='_blank' rel='noopener'>Carandiru</a></td><td>2003</td><td>Brazil, Argentina <span class='pill' style='font-size:10px;padding:1px 6px'>coprod.</span></td><td>Héctor Babenco</td><td>—</td><td>★ 4.18</td><td>116,392</td><td><a href='https://letterboxd.com/film/carandiru/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>8</td><td><strong>#67</strong></td><td><a href='https://letterboxd.com/film/a-dogs-will/' target='_blank' rel='noopener'>A Dog&#x27;s Will</a></td><td>2000</td><td>Brazil</td><td>Guel Arraes</td><td>Portuguese</td><td>★ 4.18</td><td>132,994</td><td><a href='https://letterboxd.com/film/a-dogs-will/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>9</td><td><strong>#81</strong></td><td><a href='https://letterboxd.com/film/the-second-mother/' target='_blank' rel='noopener'>The Second Mother</a></td><td>2015</td><td>Brazil</td><td>Anna Muylaert</td><td>Portuguese</td><td>★ 4.16</td><td>161,098</td><td><a href='https://letterboxd.com/film/the-second-mother/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>10</td><td><strong>#89</strong></td><td><a href='https://letterboxd.com/film/they-dont-wear-black-tie/' target='_blank' rel='noopener'>They Don&#x27;t Wear Black Tie</a></td><td>1981</td><td>Brazil</td><td>Leon Hirszman</td><td>—</td><td>★ 4.15</td><td>21,727</td><td><a href='https://letterboxd.com/film/they-dont-wear-black-tie/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>11</td><td><strong>#143</strong></td><td><a href='https://letterboxd.com/film/manas/' target='_blank' rel='noopener'>Manas</a></td><td>2024</td><td>Brazil, Portugal, France, Belgium <span class='pill' style='font-size:10px;padding:1px 6px'>coprod.</span></td><td>Marianna Brennand</td><td>—</td><td>★ 4.10</td><td>24,510</td><td><a href='https://letterboxd.com/film/manas/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>12</td><td><strong>#144</strong></td><td><a href='https://letterboxd.com/film/invisible-life/' target='_blank' rel='noopener'>Invisible Life</a></td><td>2019</td><td>Brazil, Germany <span class='pill' style='font-size:10px;padding:1px 6px'>coprod.</span></td><td>Karim Aïnouz</td><td>Portuguese</td><td>★ 4.09</td><td>40,794</td><td><a href='https://letterboxd.com/film/invisible-life/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>13</td><td><strong>#154</strong></td><td><a href='https://letterboxd.com/film/monicas-gang-in-an-adventure-in-time/' target='_blank' rel='noopener'>Monica&#x27;s Gang in an Adventure in Time</a></td><td>2007</td><td>Brazil</td><td>Mauricio de Sousa</td><td>—</td><td>★ 4.09</td><td>17,805</td><td><a href='https://letterboxd.com/film/monicas-gang-in-an-adventure-in-time/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>14</td><td><strong>#161</strong></td><td><a href='https://letterboxd.com/film/basic-sanitation-the-movie/' target='_blank' rel='noopener'>Basic Sanitation, the Movie</a></td><td>2007</td><td>Brazil</td><td>Jorge Furtado</td><td>—</td><td>★ 4.09</td><td>116,588</td><td><a href='https://letterboxd.com/film/basic-sanitation-the-movie/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>15</td><td><strong>#171</strong></td><td><a href='https://letterboxd.com/film/latin-blood-the-ballad-of-ney-matogrosso/' target='_blank' rel='noopener'>Latin Blood – The Ballad of Ney Matogrosso</a></td><td>2025</td><td>Brazil</td><td>Esmir Filho</td><td>—</td><td>★ 4.08</td><td>184,268</td><td><a href='https://letterboxd.com/film/latin-blood-the-ballad-of-ney-matogrosso/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>16</td><td><strong>#174</strong></td><td><a href='https://letterboxd.com/film/sao-paulo-incorporated/' target='_blank' rel='noopener'>São Paulo, Incorporated</a></td><td>1965</td><td>Brazil</td><td>Luiz Sérgio Person</td><td>—</td><td>★ 4.07</td><td>21,901</td><td><a href='https://letterboxd.com/film/sao-paulo-incorporated/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>17</td><td><strong>#184</strong></td><td><a href='https://letterboxd.com/film/the-boy-and-the-wind/' target='_blank' rel='noopener'>The Boy and the Wind</a></td><td>1967</td><td>Brazil</td><td>Carlos Hugo Christensen</td><td>—</td><td>★ 4.07</td><td>3,454</td><td><a href='https://letterboxd.com/film/the-boy-and-the-wind/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>18</td><td><strong>#200</strong></td><td><a href='https://letterboxd.com/film/elite-squad/' target='_blank' rel='noopener'>Elite Squad</a></td><td>2007</td><td>Brazil</td><td>José Padilha</td><td>—</td><td>★ 4.06</td><td>231,112</td><td><a href='https://letterboxd.com/film/elite-squad/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>19</td><td><strong>#209</strong></td><td><a href='https://letterboxd.com/film/movie-dementia/' target='_blank' rel='noopener'>Movie Dementia</a></td><td>1986</td><td>Brazil</td><td>Carlos Reichenbach</td><td>—</td><td>★ 4.05</td><td>5,957</td><td><a href='https://letterboxd.com/film/movie-dementia/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>20</td><td><strong>#221</strong></td><td><a href='https://letterboxd.com/film/lisbela-and-the-prisoner/' target='_blank' rel='noopener'>Lisbela and the Prisoner</a></td><td>2003</td><td>Brazil</td><td>Guel Arraes</td><td>—</td><td>★ 4.05</td><td>39,646</td><td><a href='https://letterboxd.com/film/lisbela-and-the-prisoner/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>21</td><td><strong>#224</strong></td><td><a href='https://letterboxd.com/film/to-the-left-of-the-father/' target='_blank' rel='noopener'>To the Left of the Father</a></td><td>2001</td><td>Brazil</td><td>Luiz Fernando Carvalho</td><td>—</td><td>★ 4.04</td><td>4,971</td><td><a href='https://letterboxd.com/film/to-the-left-of-the-father/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>22</td><td><strong>#225</strong></td><td><a href='https://letterboxd.com/film/compasso-de-espera/' target='_blank' rel='noopener'>Compasso de Espera</a></td><td>1969</td><td>Brazil</td><td>Antunes Filho</td><td>Portuguese</td><td>★ 4.04</td><td>1,933</td><td><a href='https://letterboxd.com/film/compasso-de-espera/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>23</td><td><strong>#230</strong></td><td><a href='https://letterboxd.com/film/my-sweet-orange-tree-2012/' target='_blank' rel='noopener'>My Sweet Orange Tree</a></td><td>2012</td><td>Brazil</td><td>Marcos Bernstein</td><td>Portuguese</td><td>★ 4.04</td><td>22,454</td><td><a href='https://letterboxd.com/film/my-sweet-orange-tree-2012/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>24</td><td><strong>#232</strong></td><td><a href='https://letterboxd.com/film/brainstorm-2000/' target='_blank' rel='noopener'>Brainstorm</a></td><td>2000</td><td>Brazil</td><td>Laís Bodanzky</td><td>—</td><td>★ 4.04</td><td>65,810</td><td><a href='https://letterboxd.com/film/brainstorm-2000/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>25</td><td><strong>#241</strong></td><td><a href='https://letterboxd.com/film/foreign-land/' target='_blank' rel='noopener'>Foreign Land</a></td><td>1995</td><td>Brazil, Portugal <span class='pill' style='font-size:10px;padding:1px 6px'>coprod.</span></td><td>Walter Salles, Daniela Thomas</td><td>—</td><td>★ 4.03</td><td>35,950</td><td><a href='https://letterboxd.com/film/foreign-land/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>26</td><td><strong>#242</strong></td><td><a href='https://letterboxd.com/film/estomago-a-gastronomic-story/' target='_blank' rel='noopener'>Estômago: A Gastronomic Story</a></td><td>2007</td><td>Brazil, Italy <span class='pill' style='font-size:10px;padding:1px 6px'>coprod.</span></td><td>Marcos Jorge</td><td>—</td><td>★ 4.02</td><td>111,549</td><td><a href='https://letterboxd.com/film/estomago-a-gastronomic-story/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr>
+<tr><td>27</td><td><strong>#244</strong></td><td><a href='https://letterboxd.com/film/the-man-who-copied/' target='_blank' rel='noopener'>The Man Who Copied</a></td><td>2003</td><td>Brazil</td><td>Jorge Furtado</td><td>—</td><td>★ 4.03</td><td>60,712</td><td><a href='https://letterboxd.com/film/the-man-who-copied/' target='_blank' rel='noopener'>Letterboxd ↗</a></td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="top20-5k" class="card">
+    <h2>5. Letterboxd Weekly Top 20 & All-Time Top 5,000 Popular — Transparent Audit Status</h2>
+    <div class="alert-box">
+      <strong>Cloudflare Block (<code>HTTP 403</code>) — No MDBList Substitution & Zero Invention:</strong> Dynamic routes <code>letterboxd.com/films/popular/this/week/</code>, <code>/films/popular/</code>, <code>/films/popular/country/brazil/</code>, and <code>/films/popular/country/india/</code> are gated by Cloudflare anti-bot protection. Strictly honoring Priscila's requirement not to substitute Letterboxd's ranking with MDBList, we list verified anchor titles below and flag the remaining rows for a quick 2-minute human browser export.
+    </div>
+    <div class="grid-2">
+      <div>
+        <h3>Letterboxd Native Weekly Top 20</h3>
+        <table>
+          <thead><tr><th>Rank</th><th>Title (Year)</th><th>Country of Production</th><th>Status (Dec 28, 2026)</th></tr></thead>
+          <tbody>
+            <tr><td><strong>#1</strong></td><td>Avengers: Doomsday (2026)</td><td>United States</td><td>Confirmed #1 weekly (record 1M logs in 4 days; 2,439,043 ratings Dec 27)</td></tr>
+            <tr><td><strong>#2</strong></td><td>Dune: Part Three (2026)</td><td>United States / Canada</td><td>Confirmed co-opening "Dunesday" surge (1,450,716 ratings Dec 27)</td></tr>
+            <tr><td><strong>#3 to #20</strong></td><td><em>Awaiting direct browser capture</em></td><td>—</td><td><span class="pill pill-red">BLOCKED CLOUDFLARE 403</span> — not replaced with MDBList</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <h3>All-Time Top 5,000 Popular (Brazil 24 · India 20)</h3>
+        <table>
+          <thead><tr><th>Cohort</th><th>Live-Verified Anchors (Dec 27, 2026)</th><th>Pending (Cloudflare 403)</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Brazil (24)</strong></td><td>#267 <em>City of God</em> (1,402,486 ratings) · #449 <em>I'm Still Here</em> (845,767) · #579 <em>The Secret Agent</em> (693,941)</td><td>21 remaining titles + total re-verification — <span class="pill pill-red">TO VERIFY in browser</span></td></tr>
+            <tr><td><strong>India (20)</strong></td><td>#1,164 <em>RRR</em> (385,221 ratings)</td><td>19 remaining titles + total re-verification — <span class="pill pill-red">TO VERIFY in browser</span></td></tr>
           </tbody>
         </table>
       </div>
@@ -380,38 +390,47 @@ footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--border);font-
   </section>
 
   <section id="timeline" class="card">
-    <h2>5. Letterboxd Origin & Historical Timeline (2011–2026) & Strategic Parallel</h2>
+    <h2>6. Letterboxd Historical Timeline (2011–2026) & Strategic Parallel</h2>
     <div class="timeline">
-      <div class="tl-item"><span class="tl-year">October 2011</span> — Founded in <strong>Auckland, New Zealand</strong> by Matthew Buchanan and Karl von Randow as a side project of design studio Cactuslab.</div>
-      <div class="tl-item"><span class="tl-year">February 2013</span> — Opened to the public with ~<strong>40,000 users</strong>.</div>
-      <div class="tl-item"><span class="tl-year">February 2017</span> — IMDb shuts down its message boards (Feb 20, 2017); cinephiles migrate en masse to Letterboxd (100Mth film logged May 2017; exact "15.96M → 30M+" figure flagged TO BE VERIFIED).</div>
-      <div class="tl-item"><span class="tl-year">March 2020</span> — Reaches ~1.7–1.8 million users after nearly 9 years with zero full-time employees.</div>
-      <div class="tl-item"><span class="tl-year">Early 2021</span> — Crosses <strong>3 million users</strong> amid the pandemic surge.</div>
-      <div class="tl-item"><span class="tl-year">September 2023</span> — <strong>10 million users</strong>; Tiny Ltd acquires 60% stake (reported US$ 50–60M valuation by Variety).</div>
-      <div class="tl-item"><span class="tl-year">Late 2024</span> — Reaches <strong>17 million users</strong>.</div>
-      <div class="tl-item"><span class="tl-year">December 7, 2026</span> — Hits <strong>35 million members</strong> and is acquired by <em>The New York Times</em> for <strong>US$ 330 million in cash</strong> (closing expected Q1 2027).</div>
-    </div>
-    <div class="ok-box" style="margin-top:14px">
-      <strong>Strategic Parallel:</strong> Just as Letterboxd surged by filling the void IMDb left in 2017, <strong>Bin (`binxd.com`)</strong> captures the historic gap Letterboxd left wide open across the Global South.
+      <div class="tl-item"><span class="tl-year">October 2011</span> — Founded in <strong>Auckland, New Zealand</strong> by Matthew Buchanan & Karl von Randow (Cactuslab).</div>
+      <div class="tl-item"><span class="tl-year">February 2013</span> — Public launch (~40,000 users).</div>
+      <div class="tl-item"><span class="tl-year">February 2017</span> — IMDb shuts down its message boards (Feb 20, 2017), triggering mass cinephile migration (100Mth film logged May 2017).</div>
+      <div class="tl-item"><span class="tl-year">March 2020 → 2021</span> — ~1.8M users with zero full-time employees through March 2020; surges to 3M in early 2021.</div>
+      <div class="tl-item"><span class="tl-year">September 2023 → Late 2024</span> — 10M users & 60% stake acquired by Tiny (US$ 50–60M); reaches 17M by end of 2024.</div>
+      <div class="tl-item"><span class="tl-year">December 7, 2026</span> — 35M members; <strong>acquisition agreement announced</strong> by <em>The New York Times</em> for US$ 330M cash (<strong>not yet closed</strong>; expected Q1 2027).</div>
     </div>
   </section>
 
-  <section id="gsff" class="card">
-    <h2>6. Launchpad: GSFF (685 Submissions), Weekly Transparency & Bin Magazine</h2>
-    <div class="grid-2">
-      <div>
-        <h3>Legal Pipeline for 685 Submissions (FilmFreeway + Opt-In)</h3>
-        <p class="muted"><strong>3 pillars:</strong> (1) founding base of 685 GSFF submissions via FilmFreeway (3M+ filmmakers, 12k+ festivals); (2) <strong>mandatory weekly transparency</strong> updating 100% of directors—selected or not—via isolated <code>gsff_submissions_internal</code>; (3) conversion to verified profiles, newsletter, and Bin Magazine <strong>strictly via explicit opt-in</strong> in <code>bin_creator_optins</code> ("Claim your film"), ensuring 100% compliance with FilmFreeway Terms (Aug 13, 2026) and LGPD/GDPR.</p>
-      </div>
-      <div>
-        <h3>Integrated Bin Magazine — Issue #1 GSFF Special</h3>
-        <p class="muted"><strong>3 editorial pillars:</strong> (1) Priscila Miranda do Rosário's founding manifesto; (2) GSFF special report (Nashik Apr 2027 & Brazil); (3) <strong>Editorial mini-review with synopsis + short critique + optional filmmaker contact link</strong> for ALL submitted films (selected & non-selected) granting <strong>explicit prior written consent</strong> (hard SQL constraint <code>gsff_minireview_requires_consent</code> already deployed in <code>projeto-bin</code>).</p>
-      </div>
-    </div>
+  <section id="sources" class="card">
+    <h2>7. Master Source Ledger — Direct Links & Verification Dates (Dec 27–28, 2026)</h2>
+    
+<div class="table-wrap">
+<table>
+<thead><tr><th>Metric / Claim</th><th>Status</th><th>Direct Source</th><th>Checked</th></tr></thead>
+<tbody>
+  <tr><td>Letterboxd: 35M members; <strong>acquisition agreement announced Dec 7, 2026</strong> by NYT for US$ 330M cash (<strong>not yet completed</strong>; closing expected Q1 2027)</td><td><span class="pill pill-green">CONFIRMED</span></td><td><a href="https://investors.nytco.com/news-and-events/press-releases/news-details/2026/The-New-York-Times-Company-to-Acquire-Letterboxd/default.aspx" target="_blank">NYT Co. Press Release</a> · <a href="https://www.axios.com/2026/12/07/new-york-times-nyt-acquires-letterboxd" target="_blank">Axios</a></td><td>Dec 27–28, 2026</td></tr>
+  <tr><td>Prior sale to Tiny (60%, Sep 2023, US$ 50–60M) & 2011–2024 timeline</td><td><span class="pill pill-green">CONFIRMED</span></td><td><a href="https://investors.tiny.com/news/2023-09-29-tiny-announces-majority-acquisition-of-letterboxd" target="_blank">Tiny</a> · <a href="https://variety.com/2023/digital/news/letterboxd-acquired-50-million-deal-valuation-1235740185/" target="_blank">Variety</a> · <a href="https://www.auckland.ac.nz/en/news/2023/11/07/letterboxd-founders-smash-hit.html" target="_blank">Univ. Auckland</a></td><td>Dec 27–28, 2026</td></tr>
+  <tr><td>Domain <code>binxd.com</code> available (US$ 11.17/yr on Cloudflare Registrar)</td><td><span class="pill pill-green">CONFIRMED</span></td><td><a href="https://rdap.verisign.com/com/v1/domain/binxd.com" target="_blank">Verisign RDAP (HTTP 404 = available)</a></td><td>Dec 27, 2026</td></tr>
+  <tr><td>Priscila Miranda do Rosário Manifesto (Dec 17, 2026; 155 films / 44 countries in 3 days; ANCINE/OCA)</td><td><span class="pill pill-green">CONFIRMED</span></td><td><a href="https://globalsouth.news/blog/breaking-colonial-chains-a-cry-for-freedom/" target="_blank">Global South News</a></td><td>Dec 27–28, 2026</td></tr>
+  <tr><td>Global South Top 250 (Dec 2 header: 77 IN / 30 BR; live 250/250 audit: <strong>80 IN / 27 BR / 19 IR</strong>)</td><td><span class="pill pill-green">LIVE VERIFIED</span></td><td><a href="https://letterboxd.com/official/list/top-250-global-south-films/" target="_blank">Letterboxd Official List (pp. 1–3 + JSON-LD)</a></td><td>Dec 27–28, 2026</td></tr>
+  <tr><td>Letterboxd Traffic Nov 2026 (Semrush 84.63M: US 32.01%, BR 6.46%, UK 6.40%, IN 4.91%, FR 4.21%; Similarweb 77.6M: BR 4.44%)</td><td><span class="pill pill-green">CONFIRMED</span></td><td><a href="https://www.semrush.com/website/letterboxd.com/overview/" target="_blank">Semrush</a> · <a href="https://www.similarweb.com/website/letterboxd.com/" target="_blank">Similarweb</a></td><td>Dec 27, 2026</td></tr>
+  <tr><td><em>Elephants in the Fog</em> — France (opened Sep 23, 2026, Arizona/Les Valseurs; Day 1: 6,828 / 103 screens; Wk 1: 28,390 / 108 screens; 5 wks: <strong>80,574</strong> by Oct 28; >80k Nov 2026)</td><td><span class="pill pill-green">CONFIRMED</span></td><td><a href="https://en.wikipedia.org/wiki/Elephants_in_the_Fog" target="_blank">Wikipedia EN</a> · <a href="https://www.lesvalseurs.com/" target="_blank">Les Valseurs</a> · Zickma / CinéDweller</td><td>Dec 28, 2026</td></tr>
+  <tr><td><em>Elephants in the Fog</em> — Dec cumulative AlloCiné/CBO (89,209) vs JP Box-Office (81,417)</td><td><span class="pill pill-red">DISCREPANCY — TO VERIFY</span></td><td>CBO Box-Office (subscriber-only) / JP Box-Office no open page indexed</td><td>Dec 28, 2026</td></tr>
+  <tr><td><em>Elephants in the Fog</em> — Nepal (opened Sep 4, 2026; <strong>33,136 measured tickets</strong> FDB Nepal; <strong>NPR 13,187,845</strong> 6-wk gross) + LB 3.88/5 (9,723 ratings) + #21 Top 25 Underseen 2026</td><td><span class="pill pill-green">CONFIRMED</span></td><td><a href="https://letterboxd.com/film/elephants-in-the-fog/" target="_blank">Letterboxd</a> · <a href="https://letterboxd.com/official/list/top-25-underseen-films-of-2026/" target="_blank">Underseen #21</a> · Nepal News / The Film Nepal</td><td>Dec 27–28, 2026</td></tr>
+  <tr><td><em>King</em> (2026): Dec 24, ~5,500 India screens, Phars ₹175 cr, 6,658,583 4-day India tickets (Sacnilk), ₹313–314 cr 4d, Montevideo Dec 27 & 29 (Cinetopia), LB 2.28/5 (9,485 ratings)</td><td><span class="pill pill-green">CONFIRMED</span></td><td><a href="https://www.pinkvilla.com/entertainment/box-office/king-phars-film-reveals-sub-distributors-for-shah-rukh-khans-film-for-each-overseas-territory-1406617" target="_blank">Pinkvilla</a> · <a href="https://cineuruguay.com/peliculas/king/" target="_blank">Cine Uruguay</a> · <a href="https://letterboxd.com/film/king-2026/" target="_blank">Letterboxd</a> · Sacnilk</td><td>Dec 27, 2026</td></tr>
+  <tr><td>Cinetopia SpA (RUT 76.539.508-9, CEO Anurag Chourasia, Badajoz 100 Of. 502, Las Condes, Santiago)</td><td><span class="pill pill-green">CONFIRMED</span></td><td><a href="https://www.cinetopia.cl/contactos/" target="_blank">Cinetopia</a> · <a href="https://www.portalchile.org/empresa/cinetopia-spa-76539508" target="_blank">Portal Chile/SII</a></td><td>Dec 27, 2026</td></tr>
+  <tr><td>TMDB Terms (bars AI/ML & unlicensed commercial use) · Wikidata CC0 · FilmFreeway API ToS (Aug 13, 2026)</td><td><span class="pill pill-green">CONFIRMED</span></td><td><a href="https://www.themoviedb.org/api-terms-of-use" target="_blank">TMDB ToS</a> · <a href="https://www.wikidata.org/wiki/Wikidata:Licensing" target="_blank">Wikidata CC0</a> · <a href="https://filmfreeway.com/page/api-terms-of-service" target="_blank">FilmFreeway ToS</a></td><td>Dec 27, 2026</td></tr>
+  <tr><td>Letterboxd native Weekly Top 20 (`letterboxd.com/films/popular/this/week/`)</td><td><span class="pill pill-red">BLOCKED CLOUDFLARE 403</span></td><td><a href="https://letterboxd.com/films/popular/this/week/" target="_blank">Letterboxd (requires human browser capture; not substituted with MDBList)</a></td><td>Dec 28, 2026</td></tr>
+  <tr><td>All-Time Top 5,000 Popular: remaining 21 BR & 19 IN + popularity shares (78.4% US, 0.48% BR, 0.40% IN)</td><td><span class="pill pill-red">BLOCKED CLOUDFLARE 403</span></td><td><a href="https://letterboxd.com/films/popular/" target="_blank">Letterboxd Popular (3 BR + 1 IN confirmed; remainder requires human browser)</a></td><td>Dec 28, 2026</td></tr>
+  <tr><td>"CineMundi" study (52% / 43 of 83 / 92 countries / 197 sites) & exact 2017 "15.96M → 30M+" figure</td><td><span class="pill pill-red">UNVERIFIED — REMOVED FROM FACTS</span></td><td>No open primary source located (excluded from external pitch claims pending primary link/PDF)</td><td>Dec 28, 2026</td></tr>
+</tbody>
+</table>
+</div>
+
   </section>
 
   <footer>
-    Project Bin (`binxd.com`) · Audited Bilingual Business Plan (EN) · Generated Dec 27, 2026 by Samira Alencar (`AG-2096 [CLOUD]`) · Live experimental site: <a href="https://projeto-bin.vercel.app" target="_blank">https://projeto-bin.vercel.app</a> · Repository: <a href="https://github.com/migueldorosario1/projeto-bin" target="_blank">migueldorosario1/projeto-bin</a> · Read manual v2.1 and verified delivery against it.
+    Project Bin (`binxd.com`) · Consolidated Audited Business Plan (EN · v1.1) · Updated Dec 28, 2026 by Samira Alencar (`AG-2096 [CLOUD]`) · Live experimental site: <a href="https://projeto-bin.vercel.app" target="_blank">https://projeto-bin.vercel.app</a> · Read manual v2.1 and verified delivery against it.
   </footer>
 </main>
 <script>
